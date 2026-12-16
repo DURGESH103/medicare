@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env
+staticfiles/
+media/
+private_media/
+# Copies of setup_mysql.sql that contain a real password
+*.local.sql

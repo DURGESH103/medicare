@@ -1,0 +1,1839 @@
+{
+  "categories": [
+    {
+      "slug": "medicines",
+      "name": "Medicines",
+      "description": "Everyday relief and prescription refills",
+      "image": "category-medicines.webp",
+      "image_alt": "Blue and white capsules scattered beside a glass jar"
+    },
+    {
+      "slug": "vitamins-supplements",
+      "name": "Vitamins & Supplements",
+      "description": "Daily essentials, clearly labelled",
+      "image": "category-vitamins.webp",
+      "image_alt": "Clear jar of capsules with a blank label"
+    },
+    {
+      "slug": "personal-care",
+      "name": "Personal Care",
+      "description": "Skin, sun and oral care",
+      "image": "category-personal-care.webp",
+      "image_alt": "White pump bottle against a pale wall"
+    },
+    {
+      "slug": "baby-care",
+      "name": "Baby Care",
+      "description": "Gentle basics from day one",
+      "image": "category-baby-care.webp",
+      "image_alt": "Woman smiling at a laughing baby"
+    },
+    {
+      "slug": "healthcare-devices",
+      "name": "Healthcare Devices",
+      "description": "Reliable readings at home",
+      "image": "category-devices.webp",
+      "image_alt": "Hand holding a digital blood pressure monitor"
+    },
+    {
+      "slug": "nutrition-wellness",
+      "name": "Nutrition & Wellness",
+      "description": "Protein, fibre and calmer evenings",
+      "image": "category-nutrition.webp",
+      "image_alt": "Fruit and seed breakfast bowl surrounded by fresh ingredients"
+    }
+  ],
+  "products": [
+    {
+      "sku": "SKU-0001",
+      "name": "Paracetamol 500 mg",
+      "slug": "paracetamol-500mg",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "20 tablets",
+      "price": 45,
+      "discount_price": 38,
+      "stock_quantity": 240,
+      "is_featured": true,
+      "is_best_seller": true,
+      "created_at": "2026-01-12",
+      "sample_rating": 4.8,
+      "images": [
+        "paracetamol-500mg-1.webp",
+        {
+          "image": "paracetamol-500mg-2.webp",
+          "alt": "Cureva Paracetamol 500 mg with loose white tablets beside the carton"
+        },
+        {
+          "image": "paracetamol-500mg-3.webp",
+          "alt": "Close-up of the Paracetamol 500 mg pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Everyday tablets for pain and fever, for the home medicine cabinet.",
+      "description": "A widely used tablet for the short-term relief of mild to moderate pain and fever. Many cold and flu products also contain paracetamol, so check the labels of anything else you are taking.",
+      "highlights": [
+        "Small, easy-to-swallow tablets",
+        "Blister packed to stay dry",
+        "No prescription needed"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Paracetamol 500 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Tablet"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 25°C, in a dry place"
+        }
+      ],
+      "directions": "Follow the dose and timing on the pack leaflet. Do not take with other products containing paracetamol.",
+      "safety": "Read the label before use and keep out of reach of children. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0002",
+      "name": "Cetirizine 10 mg",
+      "slug": "cetirizine-10mg",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "10 tablets",
+      "price": 32,
+      "discount_price": null,
+      "stock_quantity": 160,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-02-03",
+      "sample_rating": 4.6,
+      "images": [
+        "cetirizine-10mg-1.webp",
+        {
+          "image": "cetirizine-10mg-2.webp",
+          "alt": "Cureva Cetirizine 10 mg with loose white tablets beside the carton"
+        },
+        {
+          "image": "cetirizine-10mg-3.webp",
+          "alt": "Close-up of the Cetirizine 10 mg pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Antihistamine tablets for common allergy symptoms.",
+      "description": "An antihistamine used for the relief of common allergy symptoms such as sneezing and a runny nose. It can make some people drowsy, so see how it affects you before driving.",
+      "highlights": [
+        "Compact pack for travel",
+        "Film-coated tablets",
+        "No prescription needed"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Cetirizine hydrochloride 10 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Film-coated tablet"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 30°C, away from light"
+        }
+      ],
+      "directions": "Follow the dose and timing on the pack leaflet.",
+      "safety": "Read the label before use and keep out of reach of children. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0003",
+      "name": "Diclofenac Pain Relief Gel",
+      "slug": "diclofenac-pain-relief-gel",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "30 g",
+      "price": 135,
+      "discount_price": 112,
+      "stock_quantity": 85,
+      "is_featured": false,
+      "is_best_seller": true,
+      "created_at": "2026-03-18",
+      "sample_rating": 4.5,
+      "images": [
+        "diclofenac-pain-relief-gel-1.webp",
+        {
+          "image": "diclofenac-pain-relief-gel-2.webp",
+          "alt": "Cureva Diclofenac Pain Relief Gel with a swatch of clear gel beside the tube"
+        },
+        {
+          "image": "diclofenac-pain-relief-gel-3.webp",
+          "alt": "Close-up of the Diclofenac Pain Relief Gel pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "A non-greasy gel for sore muscles and joints.",
+      "description": "A topical gel applied to the skin for localised muscle and joint pain. It absorbs quickly and leaves no greasy film.",
+      "highlights": [
+        "Absorbs quickly",
+        "Non-greasy finish",
+        "Screw cap with sealed nozzle"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Diclofenac diethylamine"
+        },
+        {
+          "label": "Form",
+          "value": "Topical gel"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 30°C, do not freeze"
+        }
+      ],
+      "directions": "Apply a thin layer to the affected area as described in the leaflet. Wash your hands afterwards.",
+      "safety": "For external use only. Do not apply to broken skin. Do not use if you are allergic to diclofenac, aspirin or similar medicines. Ask a pharmacist first if you are pregnant or take other medicines."
+    },
+    {
+      "sku": "SKU-0004",
+      "name": "Antacid Suspension, Mint",
+      "slug": "antacid-suspension-mint",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "200 ml",
+      "price": 124,
+      "discount_price": null,
+      "stock_quantity": 62,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-04-09",
+      "sample_rating": 4.4,
+      "images": [
+        "antacid-suspension-mint-1.webp",
+        {
+          "image": "antacid-suspension-mint-2.webp",
+          "alt": "Cureva Antacid Suspension, Mint with a measured spoonful beside the bottle"
+        },
+        {
+          "image": "antacid-suspension-mint-3.webp",
+          "alt": "Close-up of the Antacid Suspension, Mint pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Mint-flavoured liquid for occasional heartburn and acidity.",
+      "description": "A smooth liquid antacid with a mild mint flavour, for occasional heartburn and acidity. See a doctor if your symptoms last or keep coming back.",
+      "highlights": [
+        "Sugar free",
+        "Mild mint flavour",
+        "Measuring cap included"
+      ],
+      "details": [
+        {
+          "label": "Active ingredients",
+          "value": "Aluminium hydroxide, magnesium hydroxide"
+        },
+        {
+          "label": "Form",
+          "value": "Oral suspension"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 30°C, shake well before use"
+        }
+      ],
+      "directions": "Shake well. Measure with the cap provided and follow the dose on the label.",
+      "safety": "Read the label before use and keep out of reach of children. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0005",
+      "name": "Oral Rehydration Salts, Orange",
+      "slug": "oral-rehydration-salts-orange",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "10 sachets",
+      "price": 220,
+      "discount_price": 198,
+      "stock_quantity": 130,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-02-21",
+      "sample_rating": 4.7,
+      "images": [
+        "oral-rehydration-salts-orange-1.webp",
+        {
+          "image": "oral-rehydration-salts-orange-2.webp",
+          "alt": "Cureva Oral Rehydration Salts, Orange with orange powder beside the carton"
+        },
+        {
+          "image": "oral-rehydration-salts-orange-3.webp",
+          "alt": "Close-up of the Oral Rehydration Salts, Orange pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Single-serve sachets that replace fluids and electrolytes.",
+      "description": "Orange-flavoured sachets of salts and glucose to mix with drinking water. Pre-measured, so each glass has the right balance.",
+      "highlights": [
+        "Pre-measured sachets",
+        "Dissolves quickly",
+        "Light orange flavour"
+      ],
+      "details": [
+        {
+          "label": "Contains",
+          "value": "Glucose, sodium chloride, potassium chloride, sodium citrate"
+        },
+        {
+          "label": "Form",
+          "value": "Powder sachet, 21 g each"
+        },
+        {
+          "label": "Storage",
+          "value": "Cool, dry place"
+        }
+      ],
+      "directions": "Dissolve one sachet in the exact amount of drinking water stated on the pack. Discard any leftover solution after 24 hours.",
+      "safety": "Read the label before use and keep out of reach of children. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines. Get medical help promptly for babies, young children or older adults with signs of dehydration."
+    },
+    {
+      "sku": "SKU-0006",
+      "name": "Honey & Tulsi Throat Syrup",
+      "slug": "honey-tulsi-cough-syrup",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "100 ml",
+      "price": 95,
+      "discount_price": null,
+      "stock_quantity": 8,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-08-30",
+      "sample_rating": 4.3,
+      "images": [
+        "honey-tulsi-cough-syrup-1.webp",
+        {
+          "image": "honey-tulsi-cough-syrup-2.webp",
+          "alt": "Cureva Honey & Tulsi Throat Syrup with a spoonful of amber syrup beside the bottle"
+        },
+        {
+          "image": "honey-tulsi-cough-syrup-3.webp",
+          "alt": "Close-up of the Honey & Tulsi Throat Syrup pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "A soothing herbal syrup with honey, tulsi and ginger.",
+      "description": "A warming herbal syrup made with honey, tulsi and ginger to soothe a dry, tickly throat. Contains no alcohol.",
+      "highlights": [
+        "Alcohol free",
+        "Made with real honey",
+        "Non-drowsy"
+      ],
+      "details": [
+        {
+          "label": "Contains",
+          "value": "Honey, tulsi extract, ginger extract"
+        },
+        {
+          "label": "Form",
+          "value": "Syrup"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 25°C, use within 30 days of opening"
+        }
+      ],
+      "directions": "Shake well and follow the amount stated on the label.",
+      "safety": "Read the label before use and keep out of reach of children. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines. Contains honey: never give to babies under 12 months."
+    },
+    {
+      "sku": "SKU-0007",
+      "name": "Amoxicillin 500 mg",
+      "slug": "amoxicillin-500mg",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "15 capsules",
+      "price": 108,
+      "discount_price": null,
+      "stock_quantity": 70,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-01-28",
+      "sample_rating": 4.6,
+      "images": [
+        "amoxicillin-500mg-1.webp",
+        {
+          "image": "amoxicillin-500mg-2.webp",
+          "alt": "Cureva Amoxicillin 500 mg with loose two-tone capsules beside the carton"
+        },
+        {
+          "image": "amoxicillin-500mg-3.webp",
+          "alt": "Close-up of the Amoxicillin 500 mg pack"
+        }
+      ],
+      "requires_prescription": true,
+      "summary": "Prescription antibiotic. A valid prescription is needed to order.",
+      "description": "A penicillin-type antibiotic, dispensed only when prescribed by a doctor. Antibiotics do not work against viruses such as colds or flu.",
+      "highlights": [
+        "Dispensed by a registered pharmacist",
+        "Prescription checked before every order",
+        "Dosing label added for you"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Amoxicillin 500 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Capsule"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 25°C, in a dry place"
+        }
+      ],
+      "directions": "Take exactly as written on your prescription. Your pharmacist will add dosing instructions to the label when your order is dispensed.",
+      "safety": "Supplied only against a valid prescription from a registered medical practitioner. Do not share this medicine or stop taking it without speaking to your doctor. Tell your pharmacist if you have ever had a reaction to penicillin."
+    },
+    {
+      "sku": "SKU-0008",
+      "name": "Metformin 500 mg",
+      "slug": "metformin-500mg",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "30 tablets",
+      "price": 64,
+      "discount_price": null,
+      "stock_quantity": 150,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-01-28",
+      "sample_rating": 4.7,
+      "images": [
+        "metformin-500mg-1.webp",
+        {
+          "image": "metformin-500mg-2.webp",
+          "alt": "Cureva Metformin 500 mg with loose white tablets beside the carton"
+        },
+        {
+          "image": "metformin-500mg-3.webp",
+          "alt": "Close-up of the Metformin 500 mg pack"
+        }
+      ],
+      "requires_prescription": true,
+      "summary": "Prescription medicine for type 2 diabetes.",
+      "description": "A medicine prescribed for type 2 diabetes. We check your prescription before dispensing and can help you plan refills so you do not run out.",
+      "highlights": [
+        "Dispensed by a registered pharmacist",
+        "Prescription checked before every order",
+        "Dosing label added for you"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Metformin hydrochloride 500 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Tablet"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 30°C"
+        }
+      ],
+      "directions": "Take exactly as written on your prescription. Your pharmacist will add dosing instructions to the label when your order is dispensed.",
+      "safety": "Supplied only against a valid prescription from a registered medical practitioner. Do not share this medicine or stop taking it without speaking to your doctor."
+    },
+    {
+      "sku": "SKU-0009",
+      "name": "Atorvastatin 10 mg",
+      "slug": "atorvastatin-10mg",
+      "brand": "Cureva",
+      "category": "medicines",
+      "pack_size": "30 tablets",
+      "price": 142,
+      "discount_price": null,
+      "stock_quantity": 95,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-02-14",
+      "sample_rating": 4.5,
+      "images": [
+        "atorvastatin-10mg-1.webp",
+        {
+          "image": "atorvastatin-10mg-2.webp",
+          "alt": "Cureva Atorvastatin 10 mg with loose white tablets beside the carton"
+        },
+        {
+          "image": "atorvastatin-10mg-3.webp",
+          "alt": "Close-up of the Atorvastatin 10 mg pack"
+        }
+      ],
+      "requires_prescription": true,
+      "summary": "Prescription medicine for managing cholesterol.",
+      "description": "A statin prescribed to help manage cholesterol. We check your prescription before dispensing and can help you plan refills.",
+      "highlights": [
+        "Dispensed by a registered pharmacist",
+        "Prescription checked before every order",
+        "Dosing label added for you"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Atorvastatin 10 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Film-coated tablet"
+        },
+        {
+          "label": "Storage",
+          "value": "Below 30°C, away from moisture"
+        }
+      ],
+      "directions": "Take exactly as written on your prescription. Your pharmacist will add dosing instructions to the label when your order is dispensed.",
+      "safety": "Supplied only against a valid prescription from a registered medical practitioner. Do not share this medicine or stop taking it without speaking to your doctor."
+    },
+    {
+      "sku": "SKU-0010",
+      "name": "Vitamin C 1000 mg",
+      "slug": "vitamin-c-1000mg",
+      "brand": "Vitanest",
+      "category": "vitamins-supplements",
+      "pack_size": "60 tablets",
+      "price": 549,
+      "discount_price": 449,
+      "stock_quantity": 110,
+      "is_featured": true,
+      "is_best_seller": true,
+      "created_at": "2026-05-11",
+      "sample_rating": 4.7,
+      "images": [
+        "vitamin-c-1000mg-1.webp",
+        {
+          "image": "vitamin-c-1000mg-2.webp",
+          "alt": "Vitanest Vitamin C 1000 mg with loose orange tablets beside the jar"
+        },
+        {
+          "image": "vitamin-c-1000mg-3.webp",
+          "alt": "Close-up of the Vitamin C 1000 mg pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Vitamin C with rose hip in a two-month supply.",
+      "description": "High-strength vitamin C with added rose hip. Vitamin C contributes to the normal function of the immune system as part of a varied diet.",
+      "highlights": [
+        "Two-month supply",
+        "Added rose hip",
+        "Suitable for vegetarians"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "Vitamin C 1000 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Tablet"
+        },
+        {
+          "label": "Dietary",
+          "value": "Vegetarian, gluten free"
+        }
+      ],
+      "directions": "One tablet a day with food, or as advised by a health professional.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0011",
+      "name": "Vitamin D3 2000 IU",
+      "slug": "vitamin-d3-2000iu",
+      "brand": "Vitanest",
+      "category": "vitamins-supplements",
+      "pack_size": "90 softgels",
+      "price": 399,
+      "discount_price": null,
+      "stock_quantity": 140,
+      "is_featured": false,
+      "is_best_seller": true,
+      "created_at": "2026-03-02",
+      "sample_rating": 4.8,
+      "images": [
+        "vitamin-d3-2000iu-1.webp",
+        {
+          "image": "vitamin-d3-2000iu-2.webp",
+          "alt": "Vitanest Vitamin D3 2000 IU with golden softgels beside the jar"
+        },
+        {
+          "image": "vitamin-d3-2000iu-3.webp",
+          "alt": "Close-up of the Vitamin D3 2000 IU pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Small daily softgels with vitamin D3 in sunflower oil.",
+      "description": "Vitamin D3 in sunflower oil, in a small softgel. Vitamin D contributes to the maintenance of normal bones and muscle function.",
+      "highlights": [
+        "Three-month supply",
+        "Small softgels",
+        "No artificial colours"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "Vitamin D3 2000 IU (50 µg)"
+        },
+        {
+          "label": "Form",
+          "value": "Softgel"
+        },
+        {
+          "label": "Dietary",
+          "value": "Gluten free. Contains gelatine"
+        }
+      ],
+      "directions": "One softgel a day with a meal, or as advised by a health professional.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0012",
+      "name": "Omega-3 Fish Oil",
+      "slug": "omega-3-fish-oil",
+      "brand": "Vitanest",
+      "category": "vitamins-supplements",
+      "pack_size": "60 softgels",
+      "price": 799,
+      "discount_price": 649,
+      "stock_quantity": 74,
+      "is_featured": true,
+      "is_best_seller": false,
+      "created_at": "2026-06-19",
+      "sample_rating": 4.6,
+      "images": [
+        "omega-3-fish-oil-1.webp",
+        {
+          "image": "omega-3-fish-oil-2.webp",
+          "alt": "Vitanest Omega-3 Fish Oil with golden softgels beside the jar"
+        },
+        {
+          "image": "omega-3-fish-oil-3.webp",
+          "alt": "Close-up of the Omega-3 Fish Oil pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Purified fish oil with EPA and DHA and a light lemon finish.",
+      "description": "Purified fish oil providing EPA and DHA, with natural lemon oil to reduce any fishy aftertaste.",
+      "highlights": [
+        "EPA and DHA in every softgel",
+        "Lemon finish",
+        "Purified oil"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "EPA 360 mg, DHA 240 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Softgel"
+        },
+        {
+          "label": "Allergens",
+          "value": "Contains fish"
+        }
+      ],
+      "directions": "Two softgels a day with food, or as advised by a health professional.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0013",
+      "name": "Daily Multivitamin",
+      "slug": "daily-multivitamin",
+      "brand": "Vitanest",
+      "category": "vitamins-supplements",
+      "pack_size": "60 tablets",
+      "price": 529,
+      "discount_price": null,
+      "stock_quantity": 98,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-04-25",
+      "sample_rating": 4.5,
+      "images": [
+        "daily-multivitamin-1.webp",
+        {
+          "image": "daily-multivitamin-2.webp",
+          "alt": "Vitanest Daily Multivitamin with pale green tablets beside the jar"
+        },
+        {
+          "image": "daily-multivitamin-3.webp",
+          "alt": "Close-up of the Daily Multivitamin pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Twenty-two vitamins and minerals in one daily tablet.",
+      "description": "One tablet with twenty-two vitamins and minerals, for days when your diet is less varied than you would like.",
+      "highlights": [
+        "22 vitamins and minerals",
+        "One a day",
+        "Suitable for vegetarians"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "22 vitamins and minerals"
+        },
+        {
+          "label": "Form",
+          "value": "Tablet"
+        },
+        {
+          "label": "Dietary",
+          "value": "Vegetarian, gluten free"
+        }
+      ],
+      "directions": "One tablet a day with breakfast.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0014",
+      "name": "Magnesium Glycinate",
+      "slug": "magnesium-glycinate",
+      "brand": "Vitanest",
+      "category": "vitamins-supplements",
+      "pack_size": "90 capsules",
+      "price": 749,
+      "discount_price": null,
+      "stock_quantity": 45,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-10-06",
+      "sample_rating": 4.7,
+      "images": [
+        "magnesium-glycinate-1.webp",
+        {
+          "image": "magnesium-glycinate-2.webp",
+          "alt": "Vitanest Magnesium Glycinate with two-tone capsules beside the jar"
+        },
+        {
+          "image": "magnesium-glycinate-3.webp",
+          "alt": "Close-up of the Magnesium Glycinate pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Magnesium in the glycinate form, in plant-based capsules.",
+      "description": "Magnesium bound to glycine, in a plant-based capsule. Magnesium contributes to normal muscle function and a reduction of tiredness and fatigue.",
+      "highlights": [
+        "Plant-based capsule",
+        "No added sugar",
+        "Suitable for vegans"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "Elemental magnesium 200 mg"
+        },
+        {
+          "label": "Form",
+          "value": "Capsule"
+        },
+        {
+          "label": "Dietary",
+          "value": "Vegan, gluten free"
+        }
+      ],
+      "directions": "Two capsules a day with food, or as advised by a health professional.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0015",
+      "name": "Mineral Sunscreen SPF 50",
+      "slug": "mineral-sunscreen-spf-50",
+      "brand": "Dermela",
+      "category": "personal-care",
+      "pack_size": "50 g",
+      "price": 699,
+      "discount_price": 599,
+      "stock_quantity": 120,
+      "is_featured": true,
+      "is_best_seller": true,
+      "created_at": "2026-07-02",
+      "sample_rating": 4.6,
+      "images": [
+        "mineral-sunscreen-spf-50-1.webp",
+        {
+          "image": "mineral-sunscreen-spf-50-2.webp",
+          "alt": "Dermela Mineral Sunscreen SPF 50 with a swatch of white cream beside the tube"
+        },
+        {
+          "image": "mineral-sunscreen-spf-50-3.webp",
+          "alt": "Close-up of the Mineral Sunscreen SPF 50 pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Lightweight zinc oxide sunscreen that sits well under make-up.",
+      "description": "A broad-spectrum mineral sunscreen with zinc oxide. The light texture spreads easily and leaves very little white cast.",
+      "highlights": [
+        "Broad-spectrum SPF 50",
+        "Fragrance free",
+        "Water resistant"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Zinc oxide"
+        },
+        {
+          "label": "Skin type",
+          "value": "All, including sensitive"
+        },
+        {
+          "label": "Free from",
+          "value": "Fragrance, parabens"
+        }
+      ],
+      "directions": "Apply generously 15 minutes before going outside. Reapply every two hours and after swimming.",
+      "safety": "For external use only. Avoid contact with eyes. Try on a small area first and stop using it if your skin becomes irritated."
+    },
+    {
+      "sku": "SKU-0016",
+      "name": "Ceramide Moisturising Lotion",
+      "slug": "ceramide-moisturising-lotion",
+      "brand": "Dermela",
+      "category": "personal-care",
+      "pack_size": "250 ml",
+      "price": 549,
+      "discount_price": null,
+      "stock_quantity": 88,
+      "is_featured": true,
+      "is_best_seller": false,
+      "created_at": "2026-05-27",
+      "sample_rating": 4.8,
+      "images": [
+        "ceramide-moisturising-lotion-1.webp",
+        {
+          "image": "ceramide-moisturising-lotion-2.webp",
+          "alt": "Dermela Ceramide Moisturising Lotion with a swirl of white lotion beside the bottle"
+        },
+        {
+          "image": "ceramide-moisturising-lotion-3.webp",
+          "alt": "Close-up of the Ceramide Moisturising Lotion pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "A daily body lotion with ceramides for dry skin.",
+      "description": "A light daily lotion with ceramides and glycerin that leaves dry skin feeling soft, never sticky.",
+      "highlights": [
+        "Three ceramides and glycerin",
+        "Fragrance free",
+        "Absorbs in seconds"
+      ],
+      "details": [
+        {
+          "label": "Key ingredients",
+          "value": "Ceramides, glycerin, hyaluronic acid"
+        },
+        {
+          "label": "Skin type",
+          "value": "Normal to dry"
+        },
+        {
+          "label": "Free from",
+          "value": "Fragrance, parabens"
+        }
+      ],
+      "directions": "Smooth over clean skin as often as needed, ideally after bathing.",
+      "safety": "For external use only. Avoid contact with eyes. Try on a small area first and stop using it if your skin becomes irritated."
+    },
+    {
+      "sku": "SKU-0017",
+      "name": "Gentle Foaming Face Wash",
+      "slug": "gentle-foaming-face-wash",
+      "brand": "Dermela",
+      "category": "personal-care",
+      "pack_size": "150 ml",
+      "price": 349,
+      "discount_price": null,
+      "stock_quantity": 67,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-06-08",
+      "sample_rating": 4.4,
+      "images": [
+        "gentle-foaming-face-wash-1.webp",
+        {
+          "image": "gentle-foaming-face-wash-2.webp",
+          "alt": "Dermela Gentle Foaming Face Wash with a swirl of foam beside the bottle"
+        },
+        {
+          "image": "gentle-foaming-face-wash-3.webp",
+          "alt": "Close-up of the Gentle Foaming Face Wash pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Soap-free cleansing foam for everyday use.",
+      "description": "A soap-free foam that lifts away sunscreen, oil and city dust without leaving skin feeling tight.",
+      "highlights": [
+        "Soap free",
+        "Skin-friendly pH",
+        "Ready-made foam"
+      ],
+      "details": [
+        {
+          "label": "Key ingredients",
+          "value": "Glycerin, panthenol"
+        },
+        {
+          "label": "Skin type",
+          "value": "Normal to oily"
+        },
+        {
+          "label": "Free from",
+          "value": "Soap, sulphates"
+        }
+      ],
+      "directions": "Massage onto damp skin morning and evening, then rinse.",
+      "safety": "For external use only. Avoid contact with eyes. Try on a small area first and stop using it if your skin becomes irritated."
+    },
+    {
+      "sku": "SKU-0018",
+      "name": "Sensitive Care Toothpaste",
+      "slug": "sensitive-care-toothpaste",
+      "brand": "Dermela",
+      "category": "personal-care",
+      "pack_size": "100 g",
+      "price": 185,
+      "discount_price": 165,
+      "stock_quantity": 190,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-02-17",
+      "sample_rating": 4.5,
+      "images": [
+        "sensitive-care-toothpaste-1.webp",
+        {
+          "image": "sensitive-care-toothpaste-2.webp",
+          "alt": "Dermela Sensitive Care Toothpaste with a swirl of white toothpaste beside the tube"
+        },
+        {
+          "image": "sensitive-care-toothpaste-3.webp",
+          "alt": "Close-up of the Sensitive Care Toothpaste pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Daily fluoride toothpaste for sensitive teeth.",
+      "description": "A low-abrasion fluoride toothpaste made for sensitive teeth, with a clean, mild mint flavour.",
+      "highlights": [
+        "Contains fluoride",
+        "Low abrasion",
+        "Mild mint"
+      ],
+      "details": [
+        {
+          "label": "Active ingredients",
+          "value": "Potassium nitrate, sodium fluoride"
+        },
+        {
+          "label": "Flavour",
+          "value": "Mild mint"
+        },
+        {
+          "label": "Age",
+          "value": "12 years and over"
+        }
+      ],
+      "directions": "Brush twice a day. Do not swallow.",
+      "safety": "See a dentist if sensitivity continues. Keep out of reach of children."
+    },
+    {
+      "sku": "SKU-0019",
+      "name": "Aloe Hand Sanitiser",
+      "slug": "aloe-hand-sanitiser",
+      "brand": "Dermela",
+      "category": "personal-care",
+      "pack_size": "500 ml",
+      "price": 229,
+      "discount_price": null,
+      "stock_quantity": 0,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-03-29",
+      "sample_rating": 4.3,
+      "images": [
+        "aloe-hand-sanitiser-1.webp",
+        {
+          "image": "aloe-hand-sanitiser-2.webp",
+          "alt": "Dermela Aloe Hand Sanitiser with a drop of clear gel beside the bottle"
+        },
+        {
+          "image": "aloe-hand-sanitiser-3.webp",
+          "alt": "Close-up of the Aloe Hand Sanitiser pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Quick-drying sanitiser gel with aloe, in a counter-top pump.",
+      "description": "A quick-drying alcohol gel with aloe vera, in a pump bottle that suits kitchens, desks and reception counters.",
+      "highlights": [
+        "70% alcohol",
+        "With aloe vera",
+        "Large pump bottle"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Ethanol 70% v/v"
+        },
+        {
+          "label": "Form",
+          "value": "Gel"
+        },
+        {
+          "label": "Storage",
+          "value": "Away from heat and flame"
+        }
+      ],
+      "directions": "Rub a coin-sized amount over both hands until dry.",
+      "safety": "Flammable. For external use only. Avoid contact with eyes and supervise children."
+    },
+    {
+      "sku": "SKU-0020",
+      "name": "Overnight Baby Diapers, Medium",
+      "slug": "overnight-baby-diapers",
+      "brand": "Littlebloom",
+      "category": "baby-care",
+      "pack_size": "44 count",
+      "price": 849,
+      "discount_price": 699,
+      "stock_quantity": 56,
+      "is_featured": true,
+      "is_best_seller": true,
+      "created_at": "2026-07-21",
+      "sample_rating": 4.7,
+      "images": [
+        "overnight-baby-diapers-1.webp",
+        {
+          "image": "overnight-baby-diapers-2.webp",
+          "alt": "Littlebloom Overnight Baby Diapers, Medium as a stack of two packs"
+        },
+        {
+          "image": "overnight-baby-diapers-3.webp",
+          "alt": "Close-up of the Overnight Baby Diapers, Medium pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Soft, breathable diapers for long nights.",
+      "description": "Breathable diapers with a soft inner layer and stretchy sides, made to stay comfortable through the night.",
+      "highlights": [
+        "Breathable outer layer",
+        "Wetness indicator",
+        "Stretch waistband"
+      ],
+      "details": [
+        {
+          "label": "Size",
+          "value": "Medium, 7–12 kg"
+        },
+        {
+          "label": "Count",
+          "value": "44"
+        },
+        {
+          "label": "Free from",
+          "value": "Fragrance, lotion"
+        }
+      ],
+      "directions": "Change regularly and whenever soiled.",
+      "safety": "Keep packaging away from babies and children to avoid suffocation."
+    },
+    {
+      "sku": "SKU-0021",
+      "name": "Fragrance-Free Baby Wipes",
+      "slug": "fragrance-free-baby-wipes",
+      "brand": "Littlebloom",
+      "category": "baby-care",
+      "pack_size": "72 wipes",
+      "price": 179,
+      "discount_price": null,
+      "stock_quantity": 210,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-04-14",
+      "sample_rating": 4.8,
+      "images": [
+        "fragrance-free-baby-wipes-1.webp",
+        {
+          "image": "fragrance-free-baby-wipes-2.webp",
+          "alt": "Littlebloom Fragrance-Free Baby Wipes as a stack of two packs"
+        },
+        {
+          "image": "fragrance-free-baby-wipes-3.webp",
+          "alt": "Close-up of the Fragrance-Free Baby Wipes pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Thick, gentle wipes made with 99% water.",
+      "description": "Thick, soft wipes made with 99% water for nappy changes, sticky hands and everything after lunch.",
+      "highlights": [
+        "99% water",
+        "Fragrance free",
+        "Resealable lid"
+      ],
+      "details": [
+        {
+          "label": "Count",
+          "value": "72"
+        },
+        {
+          "label": "Material",
+          "value": "Plant-based fibre"
+        },
+        {
+          "label": "Free from",
+          "value": "Fragrance, alcohol"
+        }
+      ],
+      "directions": "Wipe gently. Reseal the pack after each use.",
+      "safety": "Do not flush. Keep packaging away from babies and children."
+    },
+    {
+      "sku": "SKU-0022",
+      "name": "Baby Wash & Shampoo",
+      "slug": "baby-wash-and-shampoo",
+      "brand": "Littlebloom",
+      "category": "baby-care",
+      "pack_size": "400 ml",
+      "price": 379,
+      "discount_price": null,
+      "stock_quantity": 77,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-05-05",
+      "sample_rating": 4.6,
+      "images": [
+        "baby-wash-and-shampoo-1.webp",
+        {
+          "image": "baby-wash-and-shampoo-2.webp",
+          "alt": "Littlebloom Baby Wash & Shampoo with a swirl of lather beside the bottle"
+        },
+        {
+          "image": "baby-wash-and-shampoo-3.webp",
+          "alt": "Close-up of the Baby Wash & Shampoo pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "One mild wash for hair and body.",
+      "description": "A mild two-in-one wash for hair and body that rinses off easily at bath time.",
+      "highlights": [
+        "Hair and body",
+        "Soap free",
+        "One-hand pump"
+      ],
+      "details": [
+        {
+          "label": "Key ingredients",
+          "value": "Coconut-derived cleansers, glycerin"
+        },
+        {
+          "label": "Age",
+          "value": "From birth"
+        },
+        {
+          "label": "Free from",
+          "value": "Soap, parabens, dyes"
+        }
+      ],
+      "directions": "Lather onto wet skin and hair, then rinse well.",
+      "safety": "For external use only. Rinse eyes with water if contact occurs. Never leave a baby alone in the bath."
+    },
+    {
+      "sku": "SKU-0023",
+      "name": "Nappy Barrier Cream",
+      "slug": "nappy-rash-cream",
+      "brand": "Littlebloom",
+      "category": "baby-care",
+      "pack_size": "75 g",
+      "price": 245,
+      "discount_price": null,
+      "stock_quantity": 102,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-06-30",
+      "sample_rating": 4.7,
+      "images": [
+        "nappy-rash-cream-1.webp",
+        {
+          "image": "nappy-rash-cream-2.webp",
+          "alt": "Littlebloom Nappy Barrier Cream with a swatch of white cream beside the tube"
+        },
+        {
+          "image": "nappy-rash-cream-3.webp",
+          "alt": "Close-up of the Nappy Barrier Cream pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Zinc oxide barrier cream for nappy changes.",
+      "description": "A smooth zinc oxide cream that forms a protective layer between delicate skin and a wet nappy.",
+      "highlights": [
+        "With zinc oxide",
+        "Fragrance free",
+        "Spreads easily"
+      ],
+      "details": [
+        {
+          "label": "Active ingredient",
+          "value": "Zinc oxide"
+        },
+        {
+          "label": "Age",
+          "value": "From birth"
+        },
+        {
+          "label": "Free from",
+          "value": "Fragrance, parabens"
+        }
+      ],
+      "directions": "Apply a thin layer to clean, dry skin at each change.",
+      "safety": "For external use only. See a doctor if a rash does not improve or looks infected."
+    },
+    {
+      "sku": "SKU-0024",
+      "name": "Oat Baby Lotion",
+      "slug": "oat-baby-lotion",
+      "brand": "Littlebloom",
+      "category": "baby-care",
+      "pack_size": "300 ml",
+      "price": 389,
+      "discount_price": 329,
+      "stock_quantity": 59,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-09-12",
+      "sample_rating": 4.5,
+      "images": [
+        "oat-baby-lotion-1.webp",
+        {
+          "image": "oat-baby-lotion-2.webp",
+          "alt": "Littlebloom Oat Baby Lotion with a swirl of cream lotion beside the bottle"
+        },
+        {
+          "image": "oat-baby-lotion-3.webp",
+          "alt": "Close-up of the Oat Baby Lotion pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Light lotion with colloidal oatmeal for after the bath.",
+      "description": "A light lotion with colloidal oatmeal that keeps baby skin soft after bath time.",
+      "highlights": [
+        "With colloidal oatmeal",
+        "Fragrance free",
+        "Quick to absorb"
+      ],
+      "details": [
+        {
+          "label": "Key ingredients",
+          "value": "Colloidal oatmeal, shea butter"
+        },
+        {
+          "label": "Age",
+          "value": "From 3 months"
+        },
+        {
+          "label": "Free from",
+          "value": "Fragrance, parabens, dyes"
+        }
+      ],
+      "directions": "Massage gently into clean, dry skin.",
+      "safety": "For external use only. Avoid contact with eyes. Try on a small area first and stop using it if your skin becomes irritated."
+    },
+    {
+      "sku": "SKU-0025",
+      "name": "Upper Arm Blood Pressure Monitor",
+      "slug": "blood-pressure-monitor",
+      "brand": "Pulsara",
+      "category": "healthcare-devices",
+      "pack_size": "1 unit",
+      "price": 2499,
+      "discount_price": 1899,
+      "stock_quantity": 34,
+      "is_featured": true,
+      "is_best_seller": true,
+      "created_at": "2026-08-04",
+      "sample_rating": 4.6,
+      "images": [
+        "blood-pressure-monitor-1.webp",
+        {
+          "image": "blood-pressure-monitor-2.webp",
+          "alt": "Pulsara Upper Arm Blood Pressure Monitor in front of its retail box"
+        },
+        {
+          "image": "blood-pressure-monitor-3.webp",
+          "alt": "Close-up of the Upper Arm Blood Pressure Monitor pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "One-touch monitor with a large display and memory for two people.",
+      "description": "An automatic upper arm monitor with a large, high-contrast display. Stores readings for two people so you can share a history with your doctor.",
+      "highlights": [
+        "One-touch operation",
+        "Memory for two people",
+        "Cuff fits 22–42 cm"
+      ],
+      "details": [
+        {
+          "label": "Power",
+          "value": "4 × AA batteries (included) or USB-C"
+        },
+        {
+          "label": "Memory",
+          "value": "2 users, 99 readings each"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ],
+      "directions": "Sit quietly for five minutes with your arm supported at heart level, then press Start.",
+      "safety": "Readings are for information and do not replace a professional assessment. If a reading worries you or you feel unwell, contact a healthcare professional."
+    },
+    {
+      "sku": "SKU-0026",
+      "name": "Digital Thermometer",
+      "slug": "digital-thermometer",
+      "brand": "Pulsara",
+      "category": "healthcare-devices",
+      "pack_size": "1 unit",
+      "price": 199,
+      "discount_price": null,
+      "stock_quantity": 175,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-03-11",
+      "sample_rating": 4.5,
+      "images": [
+        "digital-thermometer-1.webp",
+        {
+          "image": "digital-thermometer-2.webp",
+          "alt": "Pulsara Digital Thermometer in front of its retail box"
+        },
+        {
+          "image": "digital-thermometer-3.webp",
+          "alt": "Close-up of the Digital Thermometer pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Flexible-tip thermometer with a clear display.",
+      "description": "A water-resistant digital thermometer with a soft, flexible tip and a beep when the reading is ready.",
+      "highlights": [
+        "Flexible tip",
+        "Water resistant",
+        "Remembers last reading"
+      ],
+      "details": [
+        {
+          "label": "Range",
+          "value": "32.0–42.9°C"
+        },
+        {
+          "label": "Power",
+          "value": "LR41 battery (included)"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        }
+      ],
+      "directions": "Clean the tip before and after use. Wait for the beep before reading.",
+      "safety": "Readings are for information and do not replace a professional assessment. If a reading worries you or you feel unwell, contact a healthcare professional."
+    },
+    {
+      "sku": "SKU-0027",
+      "name": "Fingertip Pulse Oximeter",
+      "slug": "fingertip-pulse-oximeter",
+      "brand": "Pulsara",
+      "category": "healthcare-devices",
+      "pack_size": "1 unit",
+      "price": 1399,
+      "discount_price": 1099,
+      "stock_quantity": 6,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-09-25",
+      "sample_rating": 4.4,
+      "images": [
+        "fingertip-pulse-oximeter-1.webp",
+        {
+          "image": "fingertip-pulse-oximeter-2.webp",
+          "alt": "Pulsara Fingertip Pulse Oximeter in front of its retail box"
+        },
+        {
+          "image": "fingertip-pulse-oximeter-3.webp",
+          "alt": "Close-up of the Fingertip Pulse Oximeter pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Clip-on oximeter with a bright, rotating display.",
+      "description": "A compact fingertip device that shows oxygen saturation and pulse rate on a bright display.",
+      "highlights": [
+        "Bright OLED display",
+        "Switches off automatically",
+        "Lanyard included"
+      ],
+      "details": [
+        {
+          "label": "Measures",
+          "value": "SpO2 and pulse rate"
+        },
+        {
+          "label": "Power",
+          "value": "2 × AAA batteries (included)"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        }
+      ],
+      "directions": "Remove nail polish, clip onto a warm fingertip and keep still until the reading settles.",
+      "safety": "Readings are for information and do not replace a professional assessment. If a reading worries you or you feel unwell, contact a healthcare professional."
+    },
+    {
+      "sku": "SKU-0028",
+      "name": "Blood Glucose Monitor Kit",
+      "slug": "blood-glucose-monitor-kit",
+      "brand": "Pulsara",
+      "category": "healthcare-devices",
+      "pack_size": "Kit with 25 strips",
+      "price": 899,
+      "discount_price": null,
+      "stock_quantity": 48,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-07-15",
+      "sample_rating": 4.6,
+      "images": [
+        "blood-glucose-monitor-kit-1.webp",
+        {
+          "image": "blood-glucose-monitor-kit-2.webp",
+          "alt": "Pulsara Blood Glucose Monitor Kit in front of its retail box"
+        },
+        {
+          "image": "blood-glucose-monitor-kit-3.webp",
+          "alt": "Close-up of the Blood Glucose Monitor Kit pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Meter, lancing device and 25 strips in a zip case.",
+      "description": "Everything needed to get started in one zip case: meter, lancing device, 10 lancets and 25 test strips.",
+      "highlights": [
+        "25 strips included",
+        "No coding needed",
+        "Zip travel case"
+      ],
+      "details": [
+        {
+          "label": "In the box",
+          "value": "Meter, lancing device, 10 lancets, 25 strips, case"
+        },
+        {
+          "label": "Memory",
+          "value": "500 readings"
+        },
+        {
+          "label": "Warranty",
+          "value": "Lifetime on the meter"
+        }
+      ],
+      "directions": "Wash and dry your hands, then follow the steps in the quick-start guide.",
+      "safety": "Readings are for information and do not replace a professional assessment. If a reading worries you or you feel unwell, contact a healthcare professional. Lancets are single use: dispose of them in a sharps container."
+    },
+    {
+      "sku": "SKU-0029",
+      "name": "Plant Protein, Chocolate",
+      "slug": "plant-protein-chocolate",
+      "brand": "Nutrova",
+      "category": "nutrition-wellness",
+      "pack_size": "1 kg",
+      "price": 2199,
+      "discount_price": 1799,
+      "stock_quantity": 41,
+      "is_featured": true,
+      "is_best_seller": true,
+      "created_at": "2026-10-18",
+      "sample_rating": 4.5,
+      "images": [
+        "plant-protein-chocolate-1.webp",
+        {
+          "image": "plant-protein-chocolate-2.webp",
+          "alt": "Nutrova Plant Protein, Chocolate with a mound of cocoa-coloured powder beside the tub"
+        },
+        {
+          "image": "plant-protein-chocolate-3.webp",
+          "alt": "Close-up of the Plant Protein, Chocolate pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Pea and brown rice protein with real cocoa.",
+      "description": "A smooth blend of pea and brown rice protein with real cocoa. Mixes well with milk, plant milk or water.",
+      "highlights": [
+        "24 g protein per serving",
+        "No added sugar",
+        "Suitable for vegans"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "24 g protein, 130 kcal"
+        },
+        {
+          "label": "Servings",
+          "value": "28"
+        },
+        {
+          "label": "Allergens",
+          "value": "Made in a facility that handles soy and nuts"
+        }
+      ],
+      "directions": "Shake one scoop with 250 ml of your chosen liquid.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0030",
+      "name": "Complete Nutrition Shake, Vanilla",
+      "slug": "complete-nutrition-vanilla",
+      "brand": "Nutrova",
+      "category": "nutrition-wellness",
+      "pack_size": "400 g",
+      "price": 649,
+      "discount_price": null,
+      "stock_quantity": 66,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-06-02",
+      "sample_rating": 4.4,
+      "images": [
+        "complete-nutrition-vanilla-1.webp",
+        {
+          "image": "complete-nutrition-vanilla-2.webp",
+          "alt": "Nutrova Complete Nutrition Shake, Vanilla with a mound of cream powder beside the tub"
+        },
+        {
+          "image": "complete-nutrition-vanilla-3.webp",
+          "alt": "Close-up of the Complete Nutrition Shake, Vanilla pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "A balanced shake with protein, fibre and 26 nutrients.",
+      "description": "A vanilla shake with protein, fibre and twenty-six vitamins and minerals, for busy mornings or between meals.",
+      "highlights": [
+        "26 vitamins and minerals",
+        "Source of fibre",
+        "Smooth vanilla"
+      ],
+      "details": [
+        {
+          "label": "Per serving",
+          "value": "10 g protein, 4 g fibre"
+        },
+        {
+          "label": "Servings",
+          "value": "8"
+        },
+        {
+          "label": "Allergens",
+          "value": "Contains milk"
+        }
+      ],
+      "directions": "Mix six level scoops with 190 ml of water.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines."
+    },
+    {
+      "sku": "SKU-0031",
+      "name": "Psyllium Husk Fibre",
+      "slug": "psyllium-husk-fibre",
+      "brand": "Nutrova",
+      "category": "nutrition-wellness",
+      "pack_size": "200 g",
+      "price": 279,
+      "discount_price": null,
+      "stock_quantity": 93,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-04-02",
+      "sample_rating": 4.6,
+      "images": [
+        "psyllium-husk-fibre-1.webp",
+        {
+          "image": "psyllium-husk-fibre-2.webp",
+          "alt": "Nutrova Psyllium Husk Fibre with a mound of pale husk beside the tub"
+        },
+        {
+          "image": "psyllium-husk-fibre-3.webp",
+          "alt": "Close-up of the Psyllium Husk Fibre pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Natural fibre with nothing added.",
+      "description": "Pure psyllium husk (isabgol), a simple way to add fibre to your day. Nothing added.",
+      "highlights": [
+        "Single ingredient",
+        "Unflavoured",
+        "Suitable for vegans"
+      ],
+      "details": [
+        {
+          "label": "Ingredient",
+          "value": "Psyllium husk"
+        },
+        {
+          "label": "Dietary",
+          "value": "Vegan, gluten free"
+        },
+        {
+          "label": "Storage",
+          "value": "Cool, dry place"
+        }
+      ],
+      "directions": "Stir into a full glass of water and drink straight away. Follow with another glass.",
+      "safety": "Food supplements do not replace a varied diet. Do not exceed the stated serving. Ask a pharmacist first if you are pregnant, breastfeeding, have a medical condition or take other medicines. Always take with plenty of water. Do not use if you have difficulty swallowing."
+    },
+    {
+      "sku": "SKU-0032",
+      "name": "Chamomile Herbal Tea",
+      "slug": "chamomile-herbal-tea",
+      "brand": "Nutrova",
+      "category": "nutrition-wellness",
+      "pack_size": "25 bags",
+      "price": 249,
+      "discount_price": null,
+      "stock_quantity": 118,
+      "is_featured": false,
+      "is_best_seller": false,
+      "created_at": "2026-11-03",
+      "sample_rating": 4.7,
+      "images": [
+        "chamomile-herbal-tea-1.webp",
+        {
+          "image": "chamomile-herbal-tea-2.webp",
+          "alt": "Nutrova Chamomile Herbal Tea as a stack of two cartons"
+        },
+        {
+          "image": "chamomile-herbal-tea-3.webp",
+          "alt": "Close-up of the Chamomile Herbal Tea pack"
+        }
+      ],
+      "requires_prescription": false,
+      "summary": "Whole chamomile flowers, naturally caffeine free.",
+      "description": "Whole chamomile flowers in plastic-free tea bags. A gentle, floral cup for the end of the day.",
+      "highlights": [
+        "Caffeine free",
+        "Plastic-free bags",
+        "Whole flowers"
+      ],
+      "details": [
+        {
+          "label": "Ingredient",
+          "value": "Chamomile flowers"
+        },
+        {
+          "label": "Count",
+          "value": "25 bags"
+        },
+        {
+          "label": "Storage",
+          "value": "Airtight, away from light"
+        }
+      ],
+      "directions": "Steep one bag in freshly boiled water for 4–5 minutes.",
+      "safety": "Avoid if you are allergic to plants in the daisy family. Ask a pharmacist first if you take other medicines."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "questions-to-ask-your-pharmacist",
+      "title": "Six questions worth asking your pharmacist",
+      "excerpt": "A two-minute conversation at the counter can clear up most doubts about a new medicine.",
+      "topic": "Using medicines",
+      "image": "pharmacist-customer.webp",
+      "image_alt": "Pharmacist and customer reading a product label together",
+      "reading_minutes": 3,
+      "sections": [
+        {
+          "heading": "Before you leave the counter",
+          "paragraphs": [
+            "It is easy to nod along and only think of questions on the way home. Keeping a short list on your phone helps, especially when you are starting something new."
+          ],
+          "points": [
+            "What is this medicine for?",
+            "When should I take it, and with or without food?",
+            "What should I do if I miss a dose?",
+            "Does it mix with the other things I take, including supplements?",
+            "Which side effects should I tell you or my doctor about?",
+            "How should I store it?"
+          ]
+        },
+        {
+          "heading": "Bring a full list",
+          "paragraphs": [
+            "Tell your pharmacist about everything you take: prescriptions, over-the-counter products, vitamins and herbal remedies. A photo of each label works well.",
+            "Mention allergies, pregnancy or breastfeeding, and any long-term conditions, even when they seem unrelated."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "organise-medicines-at-home",
+      "title": "How to organise the medicines in your home",
+      "excerpt": "A simple system for storing, tracking and clearing out what you no longer need.",
+      "topic": "Home safety",
+      "image": "article-pill-organiser.webp",
+      "image_alt": "Person filling a weekly pill organiser",
+      "reading_minutes": 4,
+      "sections": [
+        {
+          "heading": "Choose the right spot",
+          "paragraphs": [
+            "Bathrooms and kitchens get warm and humid. A high, dry cupboard in a bedroom or hallway is usually better. Check each label, as some products need to be refrigerated.",
+            "If children live with you or visit, use a lockable box and keep it out of sight."
+          ]
+        },
+        {
+          "heading": "Keep the original pack",
+          "paragraphs": [
+            "The carton and leaflet carry the expiry date, batch number and instructions. If you use a weekly organiser, keep the packs close by, and ask a pharmacist whether each medicine is suitable to store that way."
+          ]
+        },
+        {
+          "heading": "Do a twice-yearly check",
+          "paragraphs": [
+            "Pick two dates that are easy to remember and go through everything."
+          ],
+          "points": [
+            "Set aside anything past its expiry date",
+            "Set aside anything without a label",
+            "Ask your pharmacy how to dispose of unwanted medicines safely"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "build-a-home-first-aid-kit",
+      "title": "What to keep in a home first-aid kit",
+      "excerpt": "The basics for small cuts and scrapes, and where to keep them so everyone can find them.",
+      "topic": "Home safety",
+      "image": "article-first-aid.webp",
+      "image_alt": "First-aid pouch, stethoscope and tablets on a blue background",
+      "reading_minutes": 3,
+      "sections": [
+        {
+          "heading": "Start with the basics",
+          "paragraphs": [
+            "You do not need much. A small box with these items covers most minor household mishaps."
+          ],
+          "points": [
+            "Plasters in several sizes",
+            "Sterile gauze and medical tape",
+            "A crepe bandage",
+            "Disposable gloves",
+            "Scissors and tweezers",
+            "A digital thermometer"
+          ]
+        },
+        {
+          "heading": "Make it easy to find",
+          "paragraphs": [
+            "Keep the kit in one place and tell everyone at home where it is. Tape a card inside the lid with your local emergency number, your doctor's number and any allergies in the family.",
+            "A kit does not replace training. Look for a certified first-aid course near you."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "small-habits-for-drinking-more-water",
+      "title": "Small habits that make drinking water easier",
+      "excerpt": "Practical prompts for busy days, with no apps or targets required.",
+      "topic": "Everyday wellness",
+      "image": "article-hydration.webp",
+      "image_alt": "Hand holding a glass of water",
+      "reading_minutes": 2,
+      "sections": [
+        {
+          "heading": "Attach it to something you already do",
+          "paragraphs": [
+            "New habits stick more easily when they follow an old one. Pour a glass while the kettle boils, when you sit down at your desk, or before each meal."
+          ],
+          "points": [
+            "Keep a bottle where you can see it",
+            "Add lemon, mint or cucumber for flavour",
+            "Carry a refillable bottle when you go out"
+          ]
+        },
+        {
+          "heading": "Needs vary",
+          "paragraphs": [
+            "How much you need depends on your size, activity, the weather and your health. Some conditions require limiting fluids, so follow your doctor's advice if they have given you any."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sun-care-basics",
+      "title": "Sun care basics for every day of the year",
+      "excerpt": "How to read a sunscreen label and the habits that matter as much as the bottle.",
+      "topic": "Skin care",
+      "image": "article-sun-care.webp",
+      "image_alt": "Wide-brimmed straw hat held up against a bright sea",
+      "reading_minutes": 3,
+      "sections": [
+        {
+          "heading": "Reading the label",
+          "paragraphs": [
+            "SPF describes protection against UVB rays. “Broad spectrum” means the product also covers UVA. Water resistance lasts for a limited time, which should be stated on the pack."
+          ]
+        },
+        {
+          "heading": "Beyond the bottle",
+          "paragraphs": [
+            "Sunscreen works best alongside other habits."
+          ],
+          "points": [
+            "Look for shade around midday",
+            "Wear a hat, sunglasses and covering clothes",
+            "Reapply as the label directs, especially after swimming"
+          ]
+        },
+        {
+          "heading": "When to see someone",
+          "paragraphs": [
+            "If you notice a new or changing mark on your skin, ask a doctor to look at it."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "make-walking-part-of-your-week",
+      "title": "Making a walk part of your week",
+      "excerpt": "Easy ways to fit more movement into an ordinary day, at your own pace.",
+      "topic": "Everyday wellness",
+      "image": "article-walking.webp",
+      "image_alt": "Older couple walking along a wooden boardwalk among trees",
+      "reading_minutes": 2,
+      "sections": [
+        {
+          "heading": "Make it easy to start",
+          "paragraphs": [
+            "Leave your shoes by the door, pick a route you enjoy, and begin with a distance that feels comfortable. Ten minutes counts."
+          ],
+          "points": [
+            "Walk while you take a phone call",
+            "Get off the bus one stop early",
+            "Invite a friend or neighbour to join you"
+          ]
+        },
+        {
+          "heading": "Listen to your body",
+          "paragraphs": [
+            "If you have a health condition, have been inactive for a while, or feel pain or dizziness, speak to a healthcare professional before doing more."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+/**
+ * SITE CONFIGURATION: branding, formats and wording for this pharmacy.
+ *
+ * Name, logo, contact details, hours, social links and delivery prices come from
+ * Pharmacy settings in the admin dashboard; the values here are used if the API
+ * cannot be reached. Everything below is SAMPLE DATA. Components read from here and never hardcode
+ * business details. See docs/CUSTOMIZATION.md for a walkthrough.
+ */
+import type { SiteConfig } from "@/types/site";
+import { withPharmacySettings } from "./pharmacy-settings";
+
+export const siteConfig: SiteConfig = withPharmacySettings({
+  /**
+   * Shows "sample data" notices and keeps mock ratings out of structured data.
+   * Set to false once real products, reviews and policies are in place.
+   */
+  demoMode: true,
+
+  name: "MediCare",
+  legalName: "MediCare Pharmacy",
+  tagline: "Your everyday pharmacy, online",
+  description:
+    "Shop medicines, vitamins, personal care, baby care and health devices from a pharmacy you can talk to. Delivered to your door.",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+
+  /**
+   * Leave `src` empty to use the built-in capsule mark, which follows the brand
+   * colours. To use your own logo, drop a file in /public and set its path.
+   */
+  logo: { src: "", width: 140, height: 36 },
+
+  /** Every tint and shade in the interface is derived from these two colours. */
+  theme: {
+    primary: "#0b7a75",
+    ink: "#10263f",
+  },
+
+  locale: "en-IN",
+  language: "en",
+  currency: "INR",
+
+  contact: {
+    phone: "+91 00000 00000",
+    email: "care@example.com",
+    address: {
+      line1: "12 Sample Market Road",
+      line2: "Ground Floor",
+      city: "New Delhi",
+      region: "Delhi",
+      postalCode: "110001",
+      country: "India",
+      countryCode: "IN",
+    },
+  },
+
+  hours: [
+    { days: "Monday to Saturday", time: "8:00 am – 10:00 pm" },
+    { days: "Sunday", time: "9:00 am – 8:00 pm" },
+  ],
+
+  /** Remove an entry to hide it everywhere. */
+  social: [
+    { platform: "instagram", url: "https://www.instagram.com/" },
+    { platform: "facebook", url: "https://www.facebook.com/" },
+    { platform: "x", url: "https://x.com/" },
+    { platform: "youtube", url: "https://www.youtube.com/" },
+  ],
+
+  delivery: {
+    fee: 49,
+    freeAbove: 499,
+    estimate: "2–4 working days",
+    dispatchCutoff: "4:00 pm",
+    areas: "across India",
+    returnWindowDays: 7,
+  },
+
+  /** Payment methods offered at checkout and listed in the footer. Each needs a match in backend/orders/payments.py. */
+  payments: [
+    {
+      id: "cod",
+      label: "Pay on delivery",
+      description: "Pay by cash or UPI when your order arrives.",
+    },
+  ],
+
+  /** Local formats used to validate forms. */
+  validation: {
+    phone: {
+      pattern: "^(\\+91[\\s-]?)?[6-9]\\d{4}[\\s-]?\\d{5}$",
+      message: "Enter a 10-digit mobile number",
+      example: "98765 43210",
+    },
+    postalCode: {
+      label: "PIN code",
+      pattern: "^[1-9]\\d{5}$",
+      message: "Enter a 6-digit PIN code",
+      example: "110001",
+    },
+  },
+
+  prescription: {
+    reviewTime: "within 4 working hours",
+    maxFileSizeMb: 5,
+  },
+
+  /** Pharmacy licence details, shown in the footer. Required in many regions. */
+  registration: {
+    label: "Pharmacy licence",
+    number: "SAMPLE-000000",
+  },
+});
