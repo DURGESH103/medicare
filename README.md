@@ -33,3 +33,5 @@ After updating the code, run `.venv\Scripts\python manage.py migrate` in `backen
 
 Never commit `backend/.env`, `frontend/.env.local`, `backend/media/` or `backend/private_media/`. Each
 folder's `.gitignore` already excludes them.
+
+To put it online, follow [docs/DEPLOY.md](docs/DEPLOY.md).

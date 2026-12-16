@@ -1,6 +1,9 @@
 import logging
 
+from django.core.files.storage import default_storage
 from django.db import DatabaseError, connection
+from django.http import FileResponse, Http404
+from django.views.decorators.http import require_safe
 from drf_spectacular.utils import extend_schema, inline_serializer
 from rest_framework import serializers
 from rest_framework.permissions import AllowAny
@@ -8,6 +11,19 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 logger = logging.getLogger(__name__)
+
+
+@require_safe
+def media(request, name):
+    """Public pictures, when they are kept in the database. Names are random and never reused."""
+    try:
+        file = default_storage.open(name)
+    except FileNotFoundError:
+        raise Http404 from None
+    response = FileResponse(file)
+    response["Cache-Control"] = "public, max-age=31536000, immutable"
+    response["Content-Security-Policy"] = "default-src 'none'; sandbox"
+    return response
 
 
 class HealthView(APIView):

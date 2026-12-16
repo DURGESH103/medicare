@@ -5,14 +5,16 @@ const isBrowser = typeof window !== "undefined";
 const LOOPBACK = ["localhost", "127.0.0.1"];
 
 /**
- * Browsers treat localhost and 127.0.0.1 as different sites and will not share
- * sign-in cookies between them. In development, call the API by whichever name
- * this page was opened with.
+ * The browser calls a hosted API through this site's own address; see the
+ * rewrites in next.config.ts. In development it calls Django by whichever name
+ * this page was opened with, because browsers treat localhost and 127.0.0.1 as
+ * different sites and will not share sign-in cookies between them.
  */
 function requestUrl(path: string): string {
   const url = new URL(apiUrl + path);
-  if (isBrowser && LOOPBACK.includes(url.hostname) && LOOPBACK.includes(window.location.hostname)) {
-    url.hostname = window.location.hostname;
+  if (isBrowser) {
+    if (!LOOPBACK.includes(url.hostname)) return url.pathname + url.search;
+    if (LOOPBACK.includes(window.location.hostname)) url.hostname = window.location.hostname;
   }
   return url.href;
 }

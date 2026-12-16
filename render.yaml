@@ -1,0 +1,48 @@
+# Render Blueprint for the API. Steps: docs/DEPLOY.md
+services:
+  - type: web
+    name: medicare-api
+    runtime: docker
+    plan: free
+    region: singapore
+    rootDir: backend
+    healthCheckPath: /api/health/
+    envVars:
+      - key: DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SIGNING_KEY
+        generateValue: true
+      # From the Connect window of TiDB Cloud
+      - key: DB_ENGINE
+        value: django_tidb
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        value: medicare_db
+      - key: DB_SSL_CA
+        value: /etc/ssl/certs/ca-certificates.crt
+      # Address of the shop on Vercel, for example https://medicare.vercel.app
+      - key: FRONTEND_URL
+        sync: false
+      # The first administrator, created once
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SEED_DEMO
+        value: "True"
+      # The free plan empties its disk on every restart
+      - key: FILE_STORAGE
+        value: database
+      - key: BEHIND_HTTPS_PROXY
+        value: "True"
+      - key: NUM_PROXIES
+        value: "3"

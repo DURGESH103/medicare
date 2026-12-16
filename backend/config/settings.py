@@ -16,6 +16,9 @@ environ.Env.read_env(BASE_DIR / ".env")
 SECRET_KEY = env.str("SECRET_KEY")
 DEBUG = env.bool("DEBUG", default=False)
 ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=[])
+# Set by Render to the address it gave this service.
+if env.str("RENDER_EXTERNAL_HOSTNAME", default=""):
+    ALLOWED_HOSTS.append(env.str("RENDER_EXTERNAL_HOSTNAME"))
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -51,6 +54,10 @@ MIDDLEWARE = [
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 
+if not DEBUG:
+    # Serves the styles of Django's own admin. `runserver` does this itself.
+    MIDDLEWARE.insert(1, "whitenoise.middleware.WhiteNoiseMiddleware")
+
 ROOT_URLCONF = "config.urls"
 WSGI_APPLICATION = "config.wsgi.application"
 
@@ -72,7 +79,8 @@ TEMPLATES = [
 
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.mysql",
+        # "django_tidb" for TiDB Cloud, a hosted database that works like MySQL.
+        "ENGINE": env.str("DB_ENGINE", default="django.db.backends.mysql"),
         "NAME": env.str("DB_NAME", default="medicare_db"),
         "USER": env.str("DB_USER", default="medicare"),
         "PASSWORD": env.str("DB_PASSWORD", default=""),
@@ -87,9 +95,12 @@ DATABASES = {
             # Stock is read after waiting for a lock, so reads must see committed data.
             "isolation_level": "read committed",
         },
-        "TEST": {"CHARSET": "utf8mb4"},
+        "TEST": {"CHARSET": "utf8mb4", "COLLATION": "utf8mb4_0900_ai_ci"},
     }
 }
+# For a database reached over the internet: encrypt, and check that it is the right server.
+if env.str("DB_SSL_CA", default=""):
+    DATABASES["default"]["OPTIONS"].update(ssl_mode="VERIFY_IDENTITY", ssl={"ca": env.str("DB_SSL_CA")})
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # Rate limits are counted here. Use Redis when running more than one process.
@@ -178,13 +189,13 @@ SPECTACULAR_SETTINGS = {
 
 # Frontend
 
+# Used for links in emails.
+FRONTEND_URL = env.str("FRONTEND_URL", default="http://localhost:3000").rstrip("/")
 # Only the listed origins may call the API from a browser.
-CORS_ALLOWED_ORIGINS = env.list("FRONTEND_ORIGINS", default=[])
+CORS_ALLOWED_ORIGINS = env.list("FRONTEND_ORIGINS", default=[FRONTEND_URL])
 CORS_ALLOW_CREDENTIALS = True
 CORS_URLS_REGEX = r"^/api/"
 CSRF_TRUSTED_ORIGINS = CORS_ALLOWED_ORIGINS
-# Used for links in emails.
-FRONTEND_URL = env.str("FRONTEND_URL", default="http://localhost:3000").rstrip("/")
 
 # Business rules. Keep the formats in step with frontend/src/config/site.ts.
 
@@ -198,12 +209,25 @@ POSTAL_CODE_PATTERN = r"[1-9]\d{5}"
 
 # Files
 
-STATIC_URL = "static/"
+STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
-MEDIA_URL = "media/"
+MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"
 # Prescriptions. Never put this inside MEDIA_ROOT or serve it directly.
 PRIVATE_MEDIA_ROOT = env.str("PRIVATE_MEDIA_ROOT", default=str(BASE_DIR / "private_media"))
+
+# "folder" keeps uploads in the folders above. "database" is for hosts that empty
+# their disk on every restart, such as Render's free plan. Choose before adding files.
+FILE_STORAGE = env.str("FILE_STORAGE", default="folder")
+if FILE_STORAGE not in ("folder", "database"):
+    raise ValueError('FILE_STORAGE must be "folder" or "database"')
+FILES_IN_DATABASE = FILE_STORAGE == "database"
+STORAGES = {
+    "default": {
+        "BACKEND": "core.files.DatabaseStorage" if FILES_IN_DATABASE else "django.core.files.storage.FileSystemStorage"
+    },
+    "staticfiles": {"BACKEND": "whitenoise.storage.CompressedStaticFilesStorage"},
+}
 
 # Email. Printed to the console until a mail server is set.
 

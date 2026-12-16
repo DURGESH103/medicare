@@ -7,3 +7,6 @@ django-filter~=26.2
 drf-spectacular~=0.30
 mysqlclient~=2.3
 Pillow~=13.0
+gunicorn~=23.0
+whitenoise~=6.9
+django-tidb~=5.2.1

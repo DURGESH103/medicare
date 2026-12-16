@@ -24,8 +24,13 @@ def image(name):
 class Command(BaseCommand):
     help = "Adds the sample catalogue, articles and reviews. Existing records are left unchanged."
 
+    def add_arguments(self, parser):
+        parser.add_argument("--if-empty", action="store_true", help="Do nothing if the shop already has categories.")
+
     @transaction.atomic
     def handle(self, *args, **options):
+        if options["if_empty"] and Category.objects.exists():
+            return
         data = json.loads((SEED / "demo.json").read_text(encoding="utf-8"))
         PharmacySettings.load()
         added = {"categories": 0, "products": 0, "articles": 0}

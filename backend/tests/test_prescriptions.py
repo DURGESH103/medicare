@@ -28,7 +28,8 @@ class PrescriptionUploadTests(ApiTest):
         self.assertEqual((data["file_name"], data["product_name"]), ("My scan.pdf", "Amoxicillin"))
         self.assertNotIn("file", data)
         saved = Prescription.objects.get()
-        self.assertTrue(Path(saved.file.path).is_relative_to(Path(settings.PRIVATE_MEDIA_ROOT).resolve()))
+        if not settings.FILES_IN_DATABASE:
+            self.assertTrue(Path(saved.file.path).is_relative_to(Path(settings.PRIVATE_MEDIA_ROOT).resolve()))
         self.assertNotIn("scan", saved.file.name)
 
     def test_medicine_not_in_the_shop(self):

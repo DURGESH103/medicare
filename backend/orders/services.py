@@ -30,8 +30,8 @@ def place_order(user, delivery_address, payment_method, expected_total=None):
         # Locked in a fixed order, so two checkouts cannot block each other.
         products = {
             product.pk: product
-            for product in Product.objects.select_for_update(of=("self",))
-            .select_related("category")
+            for product in Product.objects.select_for_update()
+            .prefetch_related("category")
             .filter(pk__in=[item.product_id for item in items])
             .order_by("pk")
         }

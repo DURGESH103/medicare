@@ -1,0 +1,9 @@
+.venv
+.env
+.env.*
+*.local.sql
+**/__pycache__
+media
+private_media
+staticfiles
+tests

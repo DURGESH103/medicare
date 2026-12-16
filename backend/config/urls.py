@@ -4,7 +4,7 @@ from django.contrib import admin
 from django.urls import include, path
 from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
 
-from core.views import HealthView
+from core.views import HealthView, media
 
 api = [
     path("health/", HealthView.as_view(), name="health"),
@@ -27,8 +27,10 @@ urlpatterns = [
     path("api/", include(api)),
 ]
 
-# Development only. In production the web server serves /media/.
-if settings.DEBUG:
+# From a folder: in development only. In production the web server serves /media/.
+if settings.FILES_IN_DATABASE:
+    urlpatterns.append(path("media/<path:name>", media))
+elif settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
 admin.site.site_header = admin.site.site_title = "MediCare administration"

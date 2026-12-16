@@ -106,8 +106,8 @@ All are under `/api/admin` and need an admin session. Each one checks the person
   packs left. This is checked when adding to the cart and again at checkout. An order uses up the packs.
 - **Sign-in tokens** are kept in `HttpOnly` cookies that scripts cannot read. Requests that change data are
   accepted only from `FRONTEND_ORIGINS`.
-- **Uploads** are checked by content, not only by name. Prescriptions are stored in `private_media/`, have no
-  public address, and open only for staff who may see prescriptions. Each opening is logged.
+- **Uploads** are checked by content, not only by name. Prescriptions are stored in `private_media/` (or in the
+  database with `FILE_STORAGE=database`), have no public address, and open only for staff who may see prescriptions. Each opening is logged.
 - **Orders** only move forward. A cancelled or delivered order cannot be reopened.
 - **Reviews** can be written once per product, after it was delivered.
 - **The admin session** is separate from the shop's: other cookies, sent only to `/api/admin/`, lasting 10 hours.
@@ -151,13 +151,16 @@ provider's signed confirmation.
 
 ## Production
 
+To put the project online with Vercel, Render and TiDB Cloud, follow [docs/DEPLOY.md](../docs/DEPLOY.md). On a server
+of your own:
+
 - Set `DEBUG=False`, new values for `SECRET_KEY` and `JWT_SIGNING_KEY`, `ALLOWED_HOSTS`, `FRONTEND_ORIGINS`,
   `FRONTEND_URL` and the email settings.
 - Serve over HTTPS with a WSGI server, not `runserver`. Run `collectstatic` and let the web server serve
   `/static/` and `/media/`, but **never** `private_media/`.
-- Put the site and API on the same parent domain, such as `www.example.com` and `api.example.com`. Browsers
-  do not send the sign-in cookies between unrelated domains. If both share one host name instead, send only
-  `/api/`, `/static/` and `/media/` to Django, because `/admin` belongs to the dashboard.
+- The site and the API may be on different domains: the browser calls the API through the site's own address, and
+  Next.js passes the calls on. If both share one host name instead, send only `/api/`, `/static/` and `/media/` to
+  Django, because `/admin` belongs to the dashboard.
 - Set `CACHE_URL` to a shared Redis server if you run more than one process, or rate limits are counted
   separately in each. Set `NUM_PROXIES` behind a proxy.
 - Back up the database, `media/` and `private_media/`, and scan uploads for viruses.
