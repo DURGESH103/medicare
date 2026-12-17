@@ -1,0 +1,11 @@
+{
+  "categories": [
+    {
+      "name": "Medicines",
+      "slug": "medicines",
+      "description": "For information only. Not on sale yet.",
+      "image": "seed/images/category-medicines.webp",
+      "image_alt": "Blue and white capsules scattered beside a glass jar"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import { getBestSellers, getProducts } from "@/lib/api";
 /** Products marked as best sellers in the dashboard. Until there are some, the newest products. */
 export async function BestSellers() {
   const bestSellers = await getBestSellers();
-  const products = bestSellers.length > 0 ? bestSellers : (await getProducts({ sort: "newest", pageSize: 8 })).results;
+  const products = bestSellers.length > 0 ? bestSellers : (await getProducts({ sort: "newest", inStock: true, pageSize: 8 })).results;
   if (products.length === 0) return null;
 
   const [title, description] =

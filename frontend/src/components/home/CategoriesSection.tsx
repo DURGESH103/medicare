@@ -12,8 +12,10 @@ export async function CategoriesSection() {
         {categories.map((category, index) => {
           // Wide, narrow, narrow / narrow, narrow, wide on large screens.
           const wide = index % 6 === 0 || index % 6 === 5;
+          // A last one left alone in its row fills it.
+          const alone = index === categories.length - 1 && index % 6 === 0;
           return (
-            <li key={category.slug} className={wide ? "lg:col-span-2" : undefined}>
+            <li key={category.slug} className={alone ? "col-span-full" : wide ? "lg:col-span-2" : undefined}>
               <Reveal delay={(index % 3) * 0.06}>
                 <CategoryCard category={category} wide={wide} />
               </Reveal>

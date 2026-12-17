@@ -3,7 +3,7 @@ Replaces the sample shop with this pharmacy's own details and products, from cor
 
 Each part runs once, so later changes made in the dashboard are never overwritten:
 - the details and first products, only while the settings still hold the sample phone number
-- the products added later, only while the shop has the first ones and none of these
+- each later list, only while the shop has the first products and none of that list
 """
 import csv
 import json
@@ -20,6 +20,10 @@ from pharmacy.models import PharmacySettings
 from products.models import Product
 
 CORE = Path(__file__).resolve().parents[2]
+# Lists added after the first one, oldest first. Product codes continue from list to list, so never
+# change the order or add rows to a list that is already live: make a new list.
+# Medicines have no stock, because they may only be sold with a pharmacy licence.
+LATER = ("more", "medicines")
 
 
 def read_json(name):
@@ -66,10 +70,17 @@ class Command(BaseCommand):
 
     def load_more(self):
         first = read_products("shop/products.csv")
-        rows = read_products("shop/more-products.csv", start=len(first) + 1)
-        if not Product.objects.filter(sku__in=first).exists() or Product.objects.filter(sku__in=rows).exists():
-            return
-        known, added = read_json("shop/shop.json")["categories"], read_json("shop/more.json")["categories"]
+        if not Product.objects.filter(sku__in=first).exists():
+            return  # another pharmacy's shop
+        known, start = read_json("shop/shop.json")["categories"], len(first) + 1
+        for name in LATER:
+            rows = read_products(f"shop/{name}.csv", start)
+            added = read_json(f"shop/{name}.json")["categories"]
+            if not Product.objects.filter(sku__in=rows).exists():
+                self.add_list(rows, known, added)
+            known, start = known + added, start + len(rows)
+
+    def add_list(self, rows, known, added):
         categories = {}
         for place, item in enumerate(known + added):
             # Categories that are already in use keep what was changed in the dashboard.
