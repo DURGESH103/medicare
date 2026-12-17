@@ -1,4 +1,4 @@
-/** MOCK DATA: sample answers. Review against your own policies before launch. */
+/** Review these answers against your own policies before launch. */
 import { siteConfig } from "@/config/site";
 import { formatPrice } from "@/lib/format";
 import type { FaqGroup } from "@/types/content";
@@ -47,7 +47,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         question: "Can I return a product?",
-        answer: `Unopened, non-medicine products can be returned within ${delivery.returnWindowDays} days of delivery. Medicines cannot be returned for safety reasons unless they arrived damaged, expired or incorrect.`,
+        answer: `Most unopened products can be returned within ${delivery.returnWindowDays} days of delivery. Medicines and supplements cannot be returned for safety reasons unless they arrived damaged, expired or incorrect.`,
       },
       {
         question: "What if something arrives damaged?",
@@ -59,13 +59,13 @@ export const faqGroups: FaqGroup[] = [
     title: "Products and advice",
     items: [
       {
-        question: "Can I speak to a pharmacist?",
+        question: "Can I ask about a product before I buy?",
         answer: `Yes. Call ${contact.phone} during opening hours or send a message from the contact page. For emergencies, contact your local emergency services.`,
       },
       {
-        question: "Where do your products come from?",
+        question: "Can you give me medical advice?",
         answer:
-          "We buy from manufacturers and authorised distributors, and check batch numbers and expiry dates when stock arrives.",
+          "No. Our team can help with products and orders. For symptoms, doses or whether a supplement suits you, ask a doctor or pharmacist.",
       },
     ],
   },

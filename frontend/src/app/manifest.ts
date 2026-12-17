@@ -3,11 +3,11 @@ import { siteConfig } from "@/config/site";
 
 /** Lets people install the shop as an app. Follows the pharmacy's name and colours. */
 export default function manifest(): MetadataRoute.Manifest {
-  const { name, legalName, description, language, theme } = siteConfig;
+  const { name, shortName, description, language, theme } = siteConfig;
   return {
     id: "/",
-    name: legalName,
-    short_name: name,
+    name,
+    short_name: shortName,
     description,
     lang: language,
     start_url: "/",

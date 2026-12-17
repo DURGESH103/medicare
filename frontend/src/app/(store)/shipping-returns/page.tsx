@@ -26,7 +26,7 @@ const sections: PolicySection[] = [
   {
     title: "What we cannot take back",
     paragraphs: ["For everyone's safety, these items cannot be returned unless they arrive damaged, expired or incorrect:"],
-    points: ["Medicines and supplements", "Opened personal care and baby care products", "Health devices with a broken hygiene seal"],
+    points: ["Medicines and supplements", "Opened personal care and hygiene products", "Health devices with a broken hygiene seal"],
   },
   {
     title: "Damaged or incorrect items",

@@ -33,7 +33,7 @@ There is nothing to create by hand. The API makes its own database and tables.
 3. Press **Deploy Blueprint** and wait until the service is **Live**.
 4. Open `https://YOUR-SERVICE.onrender.com/api/health/`. It should show `"database": "ok"`.
 
-The first start adds the sample products. Set `SEED_DEMO` to `False` first if you do not want them, but then add
+The first start adds the pharmacy's details and products from `backend/core/shop`, and the sample articles. Set `SEED_DEMO` to `False` first if you do not want them, but then add
 at least one product and one article before step 3, because the shop cannot be built empty.
 
 ## 3. Shop: Vercel

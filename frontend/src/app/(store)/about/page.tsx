@@ -6,25 +6,25 @@ import { DemoNotice } from "@/components/ui/DemoNotice";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { siteConfig } from "@/config/site";
 
-const { name, contact, delivery, prescription, registration } = siteConfig;
+const { name, contact, delivery, registration } = siteConfig;
 
 export const metadata: Metadata = {
   title: "About us",
-  description: `How ${name} works: pharmacist-led, careful with stock and easy to reach.`,
+  description: `How ${name} works: clear product information and a team that is easy to reach.`,
 };
 
 const promises = [
   {
-    title: "We tell you when you don't need it",
-    text: "If a cheaper product does the same job, or you would be better off seeing a doctor, we will say so.",
+    title: "We are easy to reach",
+    text: "Call or write to us before or after you order. A person from our team answers.",
   },
   {
-    title: "We check before we dispense",
-    text: `Every prescription is read by a pharmacist ${prescription.reviewTime}. If anything is unclear, we call.`,
+    title: "We keep prices clear",
+    text: "You see the price, any offer and the delivery charge before you place an order.",
   },
   {
-    title: "We know where stock comes from",
-    text: "We buy from manufacturers and authorised distributors, and log batch numbers and expiry dates on arrival.",
+    title: "We put things right",
+    text: "If something arrives damaged or incorrect, send us a photo and we replace it or refund you.",
   },
 ];
 
@@ -34,7 +34,7 @@ export default function AboutPage() {
       <PageHeader
         title="Good advice should come with every order"
         breadcrumb="About us"
-        description={`${name} is a neighbourhood pharmacy with an online counter. The same pharmacists serve you in ${contact.address.city} and on your phone.`}
+        description={`${name} brings everyday health and care products from ${contact.address.city} to your door.`}
       />
       <div className="container-page">
         <div className="relative h-72 overflow-hidden rounded-panel md:h-[32rem]">
@@ -48,7 +48,7 @@ export default function AboutPage() {
             className="object-cover object-[50%_30%]"
           />
         </div>
-        <DemoNotice className="mt-4">Sample text and stock photography. Replace with your own story, team and premises.</DemoNotice>
+        <DemoNotice className="mt-4">This is a stock photo, not our team or shop.</DemoNotice>
       </div>
 
       <section aria-labelledby="promises" className="container-page grid gap-8 py-14 md:py-24 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
@@ -74,19 +74,21 @@ export default function AboutPage() {
               Come and see us
             </h2>
             <ButtonLink href="/contact" className="mt-5">
-              Contact the pharmacy
+              Contact us
             </ButtonLink>
           </div>
           <div>
             <h3 className="text-lg">Find us</h3>
             <address className="mt-1 text-ink-600 not-italic">
-              {contact.address.line1}
+              {[contact.address.line1, contact.address.line2].filter(Boolean).join(", ")}
               <br />
               {contact.address.city} {contact.address.postalCode}
             </address>
-            <p className="mt-2 text-sm text-ink-600">
-              {registration.label}: {registration.number}
-            </p>
+            {registration && (
+              <p className="mt-2 text-sm text-ink-600">
+                {registration.label}: {registration.number}
+              </p>
+            )}
           </div>
           <div>
             <h3 className="text-lg">Or let us come to you</h3>

@@ -7,14 +7,14 @@ import "./globals.css";
 const heading = Red_Hat_Display({ variable: "--font-heading", subsets: ["latin", "latin-ext"] });
 const text = Red_Hat_Text({ variable: "--font-text", subsets: ["latin", "latin-ext"] });
 
-const { name, tagline, description, url, theme, language, locale } = siteConfig;
+const { name, shortName, tagline, description, url, theme, language, locale } = siteConfig;
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
   title: { default: `${name}: ${tagline}`, template: `%s | ${name}` },
   description,
   applicationName: name,
-  appleWebApp: { title: name, statusBarStyle: "default" },
+  appleWebApp: { title: shortName, statusBarStyle: "default" },
   openGraph: { type: "website", siteName: name, locale: locale.replace("-", "_"), description },
   twitter: { card: "summary_large_image" },
 };

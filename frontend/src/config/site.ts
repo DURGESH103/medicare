@@ -3,7 +3,7 @@
  *
  * Name, logo, contact details, hours, social links and delivery prices come from
  * Pharmacy settings in the admin dashboard; the values here are used if the API
- * cannot be reached. Everything below is SAMPLE DATA. Components read from here and never hardcode
+ * cannot be reached. Components read from here and never hardcode
  * business details. See docs/CUSTOMIZATION.md for a walkthrough.
  */
 import type { SiteConfig } from "@/types/site";
@@ -11,16 +11,18 @@ import { withPharmacySettings } from "./pharmacy-settings";
 
 export const siteConfig: SiteConfig = withPharmacySettings({
   /**
-   * Shows "sample data" notices and keeps mock ratings out of structured data.
-   * Set to false once real products, reviews and policies are in place.
+   * Says that the shop is not open yet, keeps ratings out of structured data and asks search
+   * engines to stay away. Set to false once products, policies and licences are confirmed.
    */
   demoMode: true,
 
-  name: "MediCare",
-  legalName: "MediCare Pharmacy",
+  name: "MediCare Pharmacy",
+  /** Under the icon of the installed app, where only about 12 letters fit. */
+  shortName: "MediCare",
+  legalName: "MediCare Healthcare",
   tagline: "Your everyday pharmacy, online",
   description:
-    "Shop medicines, vitamins, personal care, baby care and health devices from a pharmacy you can talk to. Delivered to your door.",
+    "Vitamins, personal care, first aid, hygiene products and health devices from a team you can talk to. Delivered to your door.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
 
   /**
@@ -40,30 +42,28 @@ export const siteConfig: SiteConfig = withPharmacySettings({
   currency: "INR",
 
   contact: {
-    phone: "+91 00000 00000",
-    email: "care@example.com",
+    phone: "+91 91998 32950",
+    email: "dkumar11dec2003@gmail.com",
     address: {
-      line1: "12 Sample Market Road",
-      line2: "Ground Floor",
-      city: "New Delhi",
-      region: "Delhi",
-      postalCode: "110001",
+      line1: "12, Main Road",
+      line2: "Anna Nagar",
+      city: "Chennai",
+      region: "Tamil Nadu",
+      postalCode: "600040",
       country: "India",
       countryCode: "IN",
     },
   },
 
   hours: [
-    { days: "Monday to Saturday", time: "8:00 am – 10:00 pm" },
-    { days: "Sunday", time: "9:00 am – 8:00 pm" },
+    { days: "Monday to Saturday", time: "9:00 am – 9:00 pm" },
+    { days: "Sunday", time: "10:00 am – 6:00 pm" },
   ],
 
   /** Remove an entry to hide it everywhere. */
   social: [
-    { platform: "instagram", url: "https://www.instagram.com/" },
-    { platform: "facebook", url: "https://www.facebook.com/" },
-    { platform: "x", url: "https://x.com/" },
-    { platform: "youtube", url: "https://www.youtube.com/" },
+    { platform: "instagram", url: "https://instagram.com/" },
+    { platform: "facebook", url: "https://facebook.com/" },
   ],
 
   delivery: {
@@ -95,7 +95,7 @@ export const siteConfig: SiteConfig = withPharmacySettings({
       label: "PIN code",
       pattern: "^[1-9]\\d{5}$",
       message: "Enter a 6-digit PIN code",
-      example: "110001",
+      example: "600040",
     },
   },
 
@@ -104,9 +104,9 @@ export const siteConfig: SiteConfig = withPharmacySettings({
     maxFileSizeMb: 5,
   },
 
-  /** Pharmacy licence details, shown in the footer. Required in many regions. */
-  registration: {
-    label: "Pharmacy licence",
-    number: "SAMPLE-000000",
-  },
+  /**
+   * This pharmacy has no licence number yet. Selling medicines needs one. Once there is one, add it
+   * here and it appears in the footer, on the About page and in the terms:
+   * registration: { label: "Pharmacy licence", number: "..." },
+   */
 });

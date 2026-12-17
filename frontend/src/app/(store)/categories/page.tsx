@@ -5,7 +5,7 @@ import { getCategories } from "@/lib/api";
 
 export const metadata: Metadata = {
   title: "Categories",
-  description: "Find medicines, vitamins, personal care, baby care, health devices and nutrition products.",
+  description: "Find personal care, health devices, vitamins, first aid and hygiene products.",
 };
 
 export default async function CategoriesPage() {

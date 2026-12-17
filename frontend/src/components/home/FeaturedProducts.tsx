@@ -10,7 +10,7 @@ export async function FeaturedProducts() {
       <SectionHeading
         id="featured-heading"
         title="Featured products"
-        description="Useful things to keep at home, picked by our pharmacists."
+        description="Useful things to keep at home."
         link={{ href: "/shop", label: "Shop everything" }}
       />
       <Reveal>

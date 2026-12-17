@@ -1,0 +1,76 @@
+{
+  "settings": {
+    "pharmacy_name": "MediCare Pharmacy",
+    "phone": "+91 91998 32950",
+    "email": "dkumar11dec2003@gmail.com",
+    "address_line1": "12, Main Road",
+    "address_line2": "Anna Nagar",
+    "city": "Chennai",
+    "region": "Tamil Nadu",
+    "postal_code": "600040",
+    "country": "India",
+    "opening_hours": "Monday to Saturday: 9:00 am – 9:00 pm\nSunday: 10:00 am – 6:00 pm",
+    "delivery_information": "2–4 working days",
+    "delivery_fee": "49",
+    "free_delivery_above": "499",
+    "instagram_url": "https://instagram.com/",
+    "facebook_url": "https://facebook.com/",
+    "x_url": "",
+    "youtube_url": "",
+    "linkedin_url": ""
+  },
+  "featured": [
+    "First Aid Kit",
+    "Digital BP Monitor",
+    "Daily Sunscreen SPF 50",
+    "Daily Multivitamin Tablets",
+    "Digital Thermometer",
+    "Gentle Moisturizing Lotion",
+    "Hand Sanitizer",
+    "Fingertip Pulse Oximeter"
+  ],
+  "categories": [
+    {
+      "name": "Personal Care",
+      "slug": "personal-care",
+      "description": "Skin and sun care",
+      "image": "seed/images/category-personal-care.webp",
+      "image_alt": "White pump bottle against a pale wall"
+    },
+    {
+      "name": "Healthcare Essentials",
+      "slug": "healthcare-essentials",
+      "description": "Simple checks at home",
+      "image": "shop/images/digital-thermometer.webp",
+      "image_alt": "Digital thermometer with a clear display"
+    },
+    {
+      "name": "Medical Devices",
+      "slug": "medical-devices",
+      "description": "Blood pressure and oxygen monitors",
+      "image": "seed/images/category-devices.webp",
+      "image_alt": "Hand holding a digital blood pressure monitor"
+    },
+    {
+      "name": "Vitamins",
+      "slug": "vitamins",
+      "description": "Daily vitamin supplements",
+      "image": "seed/images/category-vitamins.webp",
+      "image_alt": "Clear jar of capsules with a blank label"
+    },
+    {
+      "name": "First Aid",
+      "slug": "first-aid",
+      "description": "Bandages, gauze and kits",
+      "image": "seed/images/article-first-aid.webp",
+      "image_alt": "First-aid pouch, stethoscope and tablets on a blue background"
+    },
+    {
+      "name": "Hygiene",
+      "slug": "hygiene",
+      "description": "Masks and hand care",
+      "image": "shop/images/hand-sanitizer.webp",
+      "image_alt": "Pump bottle of hand sanitizer"
+    }
+  ]
+}

@@ -24,7 +24,13 @@ export function Logo({ inverse, className }: { inverse?: boolean; className?: st
   return (
     <span className={cn("inline-flex items-center gap-2", className)}>
       <LogoMark inverse={inverse} className="size-9" />
-      <span className={cn("font-display text-[1.375rem] font-extrabold tracking-tight", inverse && "text-white")}>
+      {/* A little smaller on narrow phones, so a longer name stays on one line. */}
+      <span
+        className={cn(
+          "font-display text-[clamp(0.9375rem,calc(10vw_-_1.0625rem),1.375rem)] font-extrabold tracking-tight whitespace-nowrap",
+          inverse && "text-white",
+        )}
+      >
         {name}
       </span>
     </span>

@@ -1,9 +1,9 @@
-import { BadgeCheck, LockKeyhole, ShieldPlus, Truck } from "lucide-react";
+import { LockKeyhole, MessageCircleQuestion, Tag, Truck } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 const items = [
-  { icon: ShieldPlus, title: "Trusted pharmacy", text: "Licensed and pharmacist-led" },
-  { icon: BadgeCheck, title: "Quality products", text: "From authorised distributors" },
+  { icon: MessageCircleQuestion, title: "Here to help", text: "Call or message our team" },
+  { icon: Tag, title: "Clear prices", text: "Offers shown before you buy" },
   { icon: LockKeyhole, title: "Secure shopping", text: "Your details stay private" },
   { icon: Truck, title: "Reliable delivery", text: `In ${siteConfig.delivery.estimate}` },
 ];

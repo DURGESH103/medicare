@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PrescriptionForm } from "@/components/forms/PrescriptionForm";
+import { DemoNotice } from "@/components/ui/DemoNotice";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { siteConfig } from "@/config/site";
 import { getProducts } from "@/lib/api";
@@ -33,6 +34,11 @@ export default function PrescriptionPage(props: PageProps<"/prescription">) {
         title="Upload a prescription"
         description={`A pharmacist reviews every prescription ${siteConfig.prescription.reviewTime}. We only dispense once it is approved.`}
       />
+      <div className="container-page">
+        <DemoNotice className="mb-8 w-fit">
+          We do not sell prescription medicines yet. Please do not send a real prescription until the shop has opened.
+        </DemoNotice>
+      </div>
       <div className="container-page grid gap-10 pb-16 md:pb-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-16">
         <Suspense fallback={<div role="status" aria-label="Loading form" className="skeleton h-96 !rounded-panel" />}>
           <Form {...props} />

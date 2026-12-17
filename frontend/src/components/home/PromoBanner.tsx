@@ -5,7 +5,7 @@ import { getProducts } from "@/lib/api";
 import { discountPercent } from "@/lib/format";
 import { shopHref } from "@/lib/shop-query";
 
-const query = { categories: ["vitamins-supplements", "nutrition-wellness"], onOffer: true };
+const query = { categories: ["vitamins"], onOffer: true };
 
 export async function PromoBanner() {
   const { results } = await getProducts(query);
@@ -20,10 +20,10 @@ export async function PromoBanner() {
             Make room for slower mornings
           </h2>
           <p className="mt-4 max-w-md text-white/80 md:text-lg">
-            Daily vitamins, plant protein and other small routines, now up to {best}% off.
+            Daily vitamins for your morning routine, now up to {best}% off.
           </p>
           <ButtonLink href={shopHref(query)} variant="inverse" size="lg" className="mt-7">
-            Shop wellness offers
+            Shop vitamin offers
           </ButtonLink>
         </div>
         <div className="relative order-1 h-60 overflow-hidden md:order-2 md:h-auto md:min-h-[26rem] md:rounded-l-full">

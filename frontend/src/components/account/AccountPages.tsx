@@ -61,7 +61,7 @@ function UploadLink() {
       </span>
       <span className="min-w-0 flex-1">
         <span className="block font-semibold">Upload a prescription</span>
-        <span className="block text-sm text-ink-600">A photo or PDF. Our pharmacist checks it for you.</span>
+        <span className="block text-sm text-ink-600">A photo or PDF. We check it and tell you the result.</span>
       </span>
       <ChevronRight aria-hidden className="size-5 shrink-0 text-brand-700" />
     </Link>

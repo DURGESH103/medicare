@@ -17,6 +17,9 @@ import { formatDate, formatPrice } from "@/lib/format";
 import { toSnapshot } from "@/store/snapshot";
 import type { Product } from "@/types/catalog";
 
+/** Categories that cannot be returned unless damaged, expired or incorrect. */
+const finalSale = ["medicines", "vitamins", "vitamins-supplements"];
+
 export async function generateStaticParams() {
   const { results } = await getProducts({ pageSize: 100 });
   return results.map(({ slug }) => ({ slug }));
@@ -26,7 +29,7 @@ export async function generateMetadata({ params }: PageProps<"/product/[slug]">)
   const product = await getProduct((await params).slug);
   if (!product) return { title: "Product not found" };
   return {
-    title: `${product.name} by ${product.brand}`,
+    title: `${product.name}, ${product.packSize}`,
     description: product.summary,
     alternates: { canonical: `/product/${product.slug}` },
     openGraph: { title: product.name, description: product.summary, images: [product.images[0].src] },
@@ -128,8 +131,8 @@ async function ProductDetails({ params }: { params: Promise<{ slug: string }> })
               </li>
               <li>
                 <RotateCcw aria-hidden />
-                {product.category === "medicines"
-                  ? "Medicines can only be returned if damaged, expired or incorrect."
+                {finalSale.includes(product.category)
+                  ? "Medicines and supplements can only be returned if damaged, expired or incorrect."
                   : `Unopened items can be returned within ${delivery.returnWindowDays} days.`}
               </li>
             </ul>
@@ -166,7 +169,7 @@ async function ProductDetails({ params }: { params: Promise<{ slug: string }> })
               <section className="mt-8">
                 <h2 className="text-2xl">Customer reviews</h2>
                 <p className="mt-1 text-sm text-ink-600">
-                  {demoMode ? "This store is a demo, so most reviews are samples." : "From customers who received this product."}
+                  {demoMode ? "This shop is not open yet, so some reviews may be samples." : "From customers who received this product."}
                 </p>
                 <ul className="mt-2 divide-y divide-line">
                   {reviews.map((review) => (

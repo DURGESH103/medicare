@@ -1,8 +1,10 @@
 import { Star } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
-/** Compact rating used on cards and product pages. */
+/** Compact rating used on cards and product pages. Nothing is shown before the first review. */
 export function Rating({ value, count }: { value: number; count: number }) {
+  if (count === 0) return null;
+
   return (
     <p className="flex items-center gap-1 text-sm">
       <Star aria-hidden className="size-3.5 fill-star text-star" />

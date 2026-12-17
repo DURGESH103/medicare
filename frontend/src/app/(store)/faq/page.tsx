@@ -33,7 +33,7 @@ export default function FaqPage() {
         <div className="rounded-panel bg-brand-50 p-7 md:flex md:items-center md:justify-between md:p-10">
           <div>
             <h2 className="text-2xl">Still have a question?</h2>
-            <p className="mt-1 text-ink-600">A pharmacist or someone from the team will get back to you.</p>
+            <p className="mt-1 text-ink-600">Someone from the team will get back to you.</p>
           </div>
           <ButtonLink href="/contact" className="mt-5 md:mt-0">
             Contact us

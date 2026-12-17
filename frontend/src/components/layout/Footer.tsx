@@ -102,7 +102,7 @@ export async function Footer() {
         <div className="container-page flex flex-col gap-4 py-6 text-sm text-white/75 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p>
-              © {legalName}. {registration.label}: {registration.number}
+              © {legalName}.{registration && ` ${registration.label}: ${registration.number}`}
             </p>
             <p>Payments accepted: {payments.map((method) => method.label.toLowerCase()).join(", ")}</p>
           </div>
@@ -118,7 +118,7 @@ export async function Footer() {
         </div>
         {demoMode && (
           <p className="container-page pb-6 text-sm text-white/75">
-            Sample store. Products, prices, reviews and contact details are placeholders until this pharmacy opens.
+            This shop is not open yet. Products, prices and policies may change before it opens, and pictures are illustrations.
           </p>
         )}
       </div>

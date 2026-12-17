@@ -15,13 +15,14 @@ from django.core.validators import validate_email
 
 
 class Command(BaseCommand):
-    help = "Creates the database, its tables, the sample catalogue (SEED_DEMO=True) and the first administrator."
+    help = "Creates the database, its tables, the first catalogue (SEED_DEMO=True) and the first administrator."
 
     def handle(self, *args, **options):
         self.create_database()
         call_command("migrate", interactive=False)
         if os.environ.get("SEED_DEMO", "").lower() == "true":
             call_command("seed_demo", if_empty=True)
+            call_command("load_shop")
         self.create_administrator()
 
     def create_database(self):

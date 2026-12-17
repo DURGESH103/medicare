@@ -1,30 +1,30 @@
-import { FileCheck2, MessageCircleQuestion, PackageCheck, RefreshCw } from "lucide-react";
+import { FileText, HandCoins, MessageCircleQuestion, RefreshCw } from "lucide-react";
 import Image from "next/image";
 import { Reveal } from "@/components/motion/Reveal";
 import { siteConfig } from "@/config/site";
 
-const { prescription, delivery } = siteConfig;
+const { delivery, payments } = siteConfig;
 
 const reasons = [
   {
     icon: MessageCircleQuestion,
-    title: "Advice before you buy",
-    text: "Ask about doses, side effects or which product suits you. A pharmacist will answer.",
+    title: "Questions answered",
+    text: "Not sure which product to choose? Call us or send a message before you buy.",
   },
   {
-    icon: FileCheck2,
-    title: "Every prescription checked",
-    text: `Upload a photo and a pharmacist reviews it ${prescription.reviewTime}, before anything is dispensed.`,
+    icon: FileText,
+    title: "Clear product information",
+    text: "Every product page shows the pack size, how to use it and what to be careful about.",
   },
   {
-    icon: PackageCheck,
-    title: "Stored and packed properly",
-    text: "Batch and expiry dates are checked on arrival and again when we pack your order.",
+    icon: HandCoins,
+    title: payments[0].label,
+    text: payments[0].description,
   },
   {
     icon: RefreshCw,
     title: "Simple returns",
-    text: `Send back unopened, non-medicine products within ${delivery.returnWindowDays} days of delivery.`,
+    text: `Send back most unopened products within ${delivery.returnWindowDays} days of delivery.`,
   },
 ];
 

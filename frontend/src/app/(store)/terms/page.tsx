@@ -5,18 +5,19 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = { title: "Terms & conditions", description: "The terms that apply when you use this website and place an order." };
 
 const { legalName, registration, contact } = siteConfig;
+const licence = registration ? ` (${registration.label.toLowerCase()} ${registration.number})` : "";
 
 const sections: PolicySection[] = [
   {
     title: "Who we are",
     paragraphs: [
-      `This website is run by ${legalName} (${registration.label.toLowerCase()} ${registration.number}), ${contact.address.city}, ${contact.address.country}.`,
+      `This website is run by ${legalName}${licence}, ${contact.address.city}, ${contact.address.country}.`,
     ],
   },
   {
     title: "Placing an order",
     paragraphs: [
-      "An order is accepted when we confirm it. We may decline or cancel an order if a product is unavailable, a price is clearly wrong, or a pharmacist decides that supplying it would not be safe. If you have already paid, we refund you in full.",
+      "An order is accepted when we confirm it. We may decline or cancel an order if a product is unavailable, a price is clearly wrong, or supplying it would not be safe. If you have already paid, we refund you in full.",
     ],
   },
   {

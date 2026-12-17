@@ -4,6 +4,7 @@ export type PaymentMethodId = "cod" | "online";
 export interface SiteConfig {
   demoMode: boolean;
   name: string;
+  shortName: string;
   legalName: string;
   tagline: string;
   description: string;
@@ -42,5 +43,5 @@ export interface SiteConfig {
     postalCode: { label: string; pattern: string; message: string; example: string };
   };
   prescription: { reviewTime: string; maxFileSizeMb: number };
-  registration: { label: string; number: string };
+  registration?: { label: string; number: string };
 }

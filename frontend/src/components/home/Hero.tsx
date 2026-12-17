@@ -9,10 +9,11 @@ import { phoneHref } from "@/lib/format";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-const indicators = ["Registered pharmacists", "Sealed, in-date stock", "Easy returns"];
+const { areas, returnWindowDays } = siteConfig.delivery;
+const indicators = [`Delivery ${areas}`, "Pay on delivery", `${returnWindowDays}-day returns`];
 
 /**
- * A giant two-tone capsule: the solid half is a way to reach a pharmacist, the
+ * A giant two-tone capsule: the solid half is a way to reach the team, the
  * other half is the photograph. The halves slide together on load. Entrances
  * only move elements, never hide them, so the first paint is complete.
  */
@@ -26,7 +27,7 @@ export function Hero() {
             Your Health, Our Everyday Priority.
           </h1>
           <p className="mt-5 max-w-md text-lg text-ink-600 md:text-xl">
-            Medicines, vitamins and daily care from pharmacists who take the time to answer your questions.
+            Vitamins, first aid and daily care from a team that takes the time to answer your questions.
           </p>
           <div className="mt-7 grid grid-cols-[auto_1fr] gap-3 sm:flex">
             <ButtonLink href="/shop" size="lg" className="!px-5 whitespace-nowrap max-xs:text-[0.9375rem] sm:!px-8">
@@ -55,7 +56,7 @@ export function Hero() {
           >
             <Phone aria-hidden className="hidden size-7 md:block" strokeWidth={1.75} />
             <p className="font-display text-base leading-tight font-bold xs:text-lg md:mt-4 md:text-3xl lg:text-2xl xl:text-3xl">
-              Talk to a pharmacist
+              Talk to our team
             </p>
             <a
               href={phoneHref}

@@ -9,7 +9,7 @@ import { sendContactMessage } from "@/lib/api/actions";
 import { email, required } from "@/lib/validation";
 import { FormError, SelectField, TextArea, TextField } from "./fields";
 
-const topics = ["A question for a pharmacist", "An existing order", "A prescription", "A return or refund", "Something else"];
+const topics = ["A question about a product", "An existing order", "A prescription", "A return or refund", "Something else"];
 
 export function ContactForm() {
   const [sentTo, setSentTo] = useState("");
@@ -49,7 +49,7 @@ export function ContactForm() {
           <option key={topic}>{topic}</option>
         ))}
       </SelectField>
-      <TextArea label="Message" hint="Please leave out sensitive medical details. A pharmacist can call you instead." {...field("message")} />
+      <TextArea label="Message" hint="Please leave out sensitive medical details. We can call you instead." {...field("message")} />
       <FormError>{formError}</FormError>
       <Button type="submit" size="lg" pending={pending} className="max-sm:w-full">
         {pending ? "Sending" : "Send message"}

@@ -167,7 +167,7 @@ function MenuContent({ close }: { close: () => void }) {
           <Phone aria-hidden className="size-5" />
         </span>
         <span>
-          <span className="block text-sm text-ink-600">Talk to a pharmacist</span>
+          <span className="block text-sm text-ink-600">Talk to our team</span>
           <span className="font-semibold tabular-nums">{siteConfig.contact.phone}</span>
         </span>
       </a>

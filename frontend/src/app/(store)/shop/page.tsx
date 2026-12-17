@@ -14,7 +14,7 @@ import { PAGE_SIZE, parseShopQuery, type RawSearchParams } from "@/lib/shop-quer
 
 export const metadata: Metadata = {
   title: "Shop all products",
-  description: "Browse medicines, vitamins, personal care, baby care, health devices and nutrition.",
+  description: "Browse personal care, health devices, vitamins, first aid and hygiene products.",
   alternates: { canonical: "/shop" },
 };
 

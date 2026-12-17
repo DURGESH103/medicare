@@ -22,7 +22,7 @@ export default function ContactPage() {
     <>
       <PageHeader
         title="Contact us"
-        description="For anything about medicines, calling is quickest. In an emergency, contact your local emergency services."
+        description="For a quick answer, call us during opening hours. In an emergency, contact your local emergency services."
       />
       <div className="container-page grid gap-10 pb-16 md:pb-24 lg:grid-cols-[minmax(0,1fr)_24rem] lg:gap-16">
         <ContactForm />

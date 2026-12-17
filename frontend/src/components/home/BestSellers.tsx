@@ -5,6 +5,8 @@ import { getBestSellers } from "@/lib/api";
 
 export async function BestSellers() {
   const products = await getBestSellers();
+  if (products.length === 0) return null;
+
   return (
     <section aria-labelledby="best-sellers-heading" className="overflow-hidden bg-surface py-14 md:py-24">
       <div className="container-page">

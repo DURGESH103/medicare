@@ -74,7 +74,7 @@ async function ArticleContent({ params }: { params: Promise<{ slug: string }> })
               doctor or pharmacist.
             </p>
             <ButtonLink href="/contact" size="sm" className="mt-4">
-              Ask a pharmacist
+              Contact us
             </ButtonLink>
           </aside>
         </div>

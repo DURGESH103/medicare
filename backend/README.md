@@ -33,6 +33,7 @@ Run these from `backend/`. They work in both Command Prompt and PowerShell, with
    ```bat
    .venv\Scripts\python manage.py migrate
    .venv\Scripts\python manage.py seed_demo
+   .venv\Scripts\python manage.py load_shop
    .venv\Scripts\python manage.py createsuperuser
    ```
 
@@ -41,6 +42,10 @@ Run these from `backend/`. They work in both Command Prompt and PowerShell, with
 After updating the code, run `migrate` again before starting the server.
 
 `seed_demo` adds sample categories, products, articles and reviews. Running it again adds nothing twice.
+
+`load_shop` then puts this pharmacy's own details and products in their place, from `core/shop/shop.json`,
+`core/shop/products.csv` and `core/shop/images/`. The samples are hidden, not deleted. It works only while the
+pharmacy settings still hold the sample phone number; after that, make changes in the admin dashboard.
 
 ## Apps
 
@@ -53,7 +58,7 @@ After updating the code, run `migrate` again before starting the server.
 | `reviews` | Product reviews and ratings |
 | `pharmacy` | Pharmacy settings, prescriptions, articles, contact messages, newsletter |
 | `adminapi` | The API behind the admin dashboard |
-| `core` | Staff roles, validation, file storage, error format, `seed_demo` |
+| `core` | Staff roles, validation, file storage, error format, `seed_demo`, `load_shop` |
 
 ## Endpoints
 

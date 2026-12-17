@@ -33,7 +33,7 @@ src/
   components/   layout, home, product, shop, cart, forms, account, ui, motion
     admin/      Dashboard parts; screens/ has one file per module
   config/       site.ts (all business details) and navigation.ts
-  data/         FAQs and placeholder testimonials
+  data/         FAQs and customer testimonials (none yet)
   hooks/        Form handling
   lib/          Formatting, validation, shop URL parsing
   lib/api/      All communication with the Django API
@@ -63,7 +63,8 @@ docs/           Customisation, how the API is used, image credits
 
 ## Before launch
 
-1. Replace the sample products, reviews, testimonials, contact details and policy text.
+1. Confirm the products, prices, contact details and policy text, and replace the illustrations with real photos.
+   Add the licence number as `registration` in `src/config/site.ts`. Medicines cannot be sold without one.
 2. Have health content reviewed by a qualified professional and policies by a lawyer.
 3. Set `demoMode: false` in `src/config/site.ts`. This removes the sample-data notices, adds ratings to
    structured data and lets search engines index the site (the demo blocks them).
