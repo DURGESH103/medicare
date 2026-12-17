@@ -5,6 +5,7 @@ from unittest.mock import patch
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core import mail
+from rest_framework.settings import api_settings
 from rest_framework_simplejwt.tokens import AccessToken
 
 from .base import PASSWORD, ApiTest, png
@@ -82,6 +83,24 @@ class LoginTests(ApiTest):
                 HTTP_X_FORWARDED_FOR=f"10.0.0.{number}",
             )
         self.assertEqual(response.status_code, 429)
+
+    def test_many_addresses_do_not_avoid_the_limit(self):
+        """As on Render: the visitor is the fourth address from the end."""
+
+        def attempt(number, email="asha@example.com", path="accounts/login/", proxies="10.0.0.1, 10.0.0.2, 10.0.0.3"):
+            return self.client.post(
+                f"/api/{path}", {"email": email, "password": "wrong"}, format="json",
+                HTTP_X_FORWARDED_FOR=f"203.0.113.{number}, {proxies}",
+            )  # fmt: skip
+
+        with patch.object(api_settings, "NUM_PROXIES", 4):
+            self.assertEqual([attempt(1, f"{n}@b.co").status_code for n in range(11)][-2:], [401, 429])
+            self.assertEqual(attempt(2, "x@b.co").status_code, 401)  # another visitor
+            codes = [attempt(n, email) for n, email in enumerate(["asha@example.com", "ASHA@example.com "] * 16, 10)]
+            self.assertEqual([codes[29].status_code, codes[30].status_code], [401, 429])
+            self.assertGreater(int(codes[30]["Retry-After"]), 60)
+            self.assertEqual(attempt(99, "someone@else.co").status_code, 401)
+            self.assertEqual(attempt(99, path="admin/auth/login/").status_code, 401)
 
     def test_expired_session_does_not_block_public_pages_or_login(self):
         self.client.cookies[settings.AUTH_COOKIE_ACCESS] = "broken"

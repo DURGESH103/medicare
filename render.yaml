@@ -44,5 +44,6 @@ services:
         value: database
       - key: BEHIND_HTTPS_PROXY
         value: "True"
+      # Visits through the shop pass three proxies, so the visitor is the fourth address from the end
       - key: NUM_PROXIES
-        value: "3"
+        value: "4"

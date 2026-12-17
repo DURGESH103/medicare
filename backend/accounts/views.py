@@ -20,6 +20,8 @@ from rest_framework_simplejwt.exceptions import TokenError
 from rest_framework_simplejwt.serializers import TokenRefreshSerializer
 from rest_framework_simplejwt.tokens import AccessToken, RefreshToken
 
+from core.throttling import SignInThrottle
+
 from .authentication import AUDIENCE_CLAIM, clear_auth_cookies, require_trusted_origin, set_auth_cookies
 from .models import Address
 from .serializers import (
@@ -61,6 +63,7 @@ class RegisterView(PublicView):
 
 
 class LoginView(PublicView):
+    throttle_classes = [SignInThrottle]
     throttle_scope = "login"
 
     @extend_schema(request=LoginSerializer, responses=ProfileSerializer)

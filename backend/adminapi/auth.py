@@ -12,6 +12,7 @@ from rest_framework_simplejwt.tokens import AccessToken
 from accounts.authentication import AUDIENCE_CLAIM, require_trusted_origin
 from accounts.serializers import LoginSerializer
 from accounts.views import PublicView
+from core.throttling import SignInThrottle
 
 from .authentication import (
     AUDIENCE,
@@ -49,6 +50,7 @@ def signed_in(user):
 
 
 class LoginView(PublicView):
+    throttle_classes = [SignInThrottle]
     throttle_scope = "admin-login"
 
     @extend_schema(request=LoginSerializer, responses=MeSerializer)
