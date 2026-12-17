@@ -9,7 +9,8 @@ A pharmacy website in two parts that communicate over a REST API.
 
 ## Start it
 
-Set up the [backend](backend/README.md#set-up) once. After that, use two terminals and start Django first,
+Set up the [backend](backend/README.md#set-up) once. After that, double-click `start.bat`:
+it updates the database, then starts both parts. Or use two terminals and start Django first,
 because the storefront reads its products and pharmacy details from it.
 
 ```bat
