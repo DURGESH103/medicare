@@ -1,8 +1,10 @@
 import type { ReactNode } from "react";
 import { SessionSync } from "@/components/account/SessionSync";
 import { CartDrawer } from "@/components/cart/CartDrawer";
+import { InstallGuide } from "@/components/install/InstallGuide";
 import { MotionProvider } from "@/components/motion/MotionProvider";
 import { Toaster } from "@/components/ui/Toaster";
+import { catchInstallPrompt } from "@/lib/install-app";
 import { AnnouncementBar } from "./AnnouncementBar";
 import { Footer } from "./Footer";
 import { MobileNavigation } from "./MobileNavigation";
@@ -12,6 +14,7 @@ import { Navbar } from "./Navbar";
 export function StoreShell({ children }: { children: ReactNode }) {
   return (
     <>
+      <script dangerouslySetInnerHTML={{ __html: catchInstallPrompt }} />
       <a
         href="#main"
         className="sr-only z-50 rounded-full bg-white px-5 py-3 font-semibold shadow-float focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
@@ -27,6 +30,7 @@ export function StoreShell({ children }: { children: ReactNode }) {
         <Footer />
         <MobileNavigation />
         <CartDrawer />
+        <InstallGuide />
         <Toaster />
         <SessionSync />
       </MotionProvider>

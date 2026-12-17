@@ -36,3 +36,9 @@ least 4.5:1 against white. `theme.ink` should be very dark.
 
 Fonts load in `src/app/layout.tsx`. Next.js needs font names written in code, so they cannot come
 from the config file.
+
+## Installable app
+
+Visitors can install the shop on a phone or computer. The name, colours and icon come from `site.ts`; see
+`src/app/manifest.ts` and `src/app/app-icon/`. The icon is the built-in mark, so change `src/lib/brand-mark.tsx`
+to use your own. `src/app/sw.js/` holds the page shown without internet. It runs only in a production build.

@@ -4,6 +4,7 @@ import {
   BookOpen,
   ChevronRight,
   CircleHelp,
+  Download,
   FileUp,
   Heart,
   House,
@@ -29,8 +30,10 @@ import { accountNav, helpNav, isActive, mainNav } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 import { useSignOut } from "@/hooks/useSignOut";
 import { phoneHref } from "@/lib/format";
+import { hiddenInApp } from "@/lib/install-app";
 import { cn } from "@/lib/utils";
 import { useUser } from "@/store/account";
+import { install } from "@/store/install";
 
 interface MenuLink {
   href: string;
@@ -129,8 +132,19 @@ function MenuContent({ close }: { close: () => void }) {
         <MenuGroup title="Shop" links={shopLinks} onNavigate={close} />
         {user && <MenuGroup title="Your account" links={accountLinks} onNavigate={close} />}
         <MenuGroup title="Help and information" links={helpLinks} onNavigate={close} />
-        {user && (
-          <div className="border-t border-line pt-3">
+        <div className={cn("border-t border-line pt-3", !user && hiddenInApp)}>
+          <button
+            type="button"
+            className={cn(item, "hover:bg-brand-50 active:bg-brand-100", hiddenInApp)}
+            onClick={() => {
+              close();
+              void install.start();
+            }}
+          >
+            <Download aria-hidden className="size-5 shrink-0 text-ink-600" />
+            Install the app
+          </button>
+          {user && (
             <button
               type="button"
               className={cn(item, "text-ink-600 hover:bg-brand-50 active:bg-brand-100")}
@@ -142,8 +156,8 @@ function MenuContent({ close }: { close: () => void }) {
               <LogOut aria-hidden className="size-5 shrink-0" />
               Sign out
             </button>
-          </div>
-        )}
+          )}
+        </div>
       </m.nav>
       <a
         href={phoneHref}

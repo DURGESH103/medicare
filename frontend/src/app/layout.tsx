@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: { default: `${name}: ${tagline}`, template: `%s | ${name}` },
   description,
   applicationName: name,
+  appleWebApp: { title: name, statusBarStyle: "default" },
   openGraph: { type: "website", siteName: name, locale: locale.replace("-", "_"), description },
   twitter: { card: "summary_large_image" },
 };

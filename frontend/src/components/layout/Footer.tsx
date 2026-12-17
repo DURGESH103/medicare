@@ -1,11 +1,13 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
+import { InstallButton } from "@/components/install/InstallButton";
 import { Logo } from "@/components/ui/Logo";
 import { SocialIcon, socialNames } from "@/components/ui/SocialIcon";
 import { helpNav, mainNav, policyNav } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 import { getCategories } from "@/lib/api";
 import { emailHref, phoneHref } from "@/lib/format";
+import { hiddenInApp } from "@/lib/install-app";
 
 function LinkColumn({ title, links }: { title: string; links: { href: string; label: string }[] }) {
   return (
@@ -50,6 +52,7 @@ export async function Footer() {
               </li>
             ))}
           </ul>
+          <InstallButton variant="inverse" size="sm" className={`mt-4 ${hiddenInApp}`} />
         </div>
 
         <LinkColumn title="Quick links" links={[...mainNav.slice(1), ...helpNav.slice(0, 3)]} />
