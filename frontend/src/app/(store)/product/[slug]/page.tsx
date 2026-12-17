@@ -18,7 +18,7 @@ import { toSnapshot } from "@/store/snapshot";
 import type { Product } from "@/types/catalog";
 
 /** Categories that cannot be returned unless damaged, expired or incorrect. */
-const finalSale = ["medicines", "vitamins", "vitamins-supplements"];
+const finalSale = ["medicines", "vitamins", "vitamins-supplements", "nutrition-wellness"];
 
 export async function generateStaticParams() {
   const { results } = await getProducts({ pageSize: 100 });
@@ -132,7 +132,7 @@ async function ProductDetails({ params }: { params: Promise<{ slug: string }> })
               <li>
                 <RotateCcw aria-hidden />
                 {finalSale.includes(product.category)
-                  ? "Medicines and supplements can only be returned if damaged, expired or incorrect."
+                  ? "This product can only be returned if damaged, expired or incorrect."
                   : `Unopened items can be returned within ${delivery.returnWindowDays} days.`}
               </li>
             </ul>

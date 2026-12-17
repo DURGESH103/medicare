@@ -28,21 +28,38 @@ class LoadShopTests(ApiTest):
         )
 
         shown = Product.objects.public().exclude(pk=mine.pk)
-        self.assertEqual(shown.count(), 15)
+        self.assertEqual(shown.count(), 49)
         self.assertFalse(shown.exclude(sku__startswith="MC-").exists())
         self.assertFalse(shown.filter(requires_prescription=True).exists())
-        self.assertEqual(Product.objects.count(), samples + 16)  # nothing was deleted
+        self.assertEqual(Product.objects.count(), samples + 50)  # nothing was deleted
         # Same name as a hidden sample, so it needs its own address.
         self.assertEqual(Product.objects.get(sku="MC-0005").slug, "digital-thermometer-mc-0005")
-        # Kept, because it holds a product that was added by hand.
-        self.assertEqual(
-            list(Category.objects.filter(is_active=True).order_by("slug").values_list("slug", flat=True)),
-            ["baby-care", "first-aid", "healthcare-essentials", "hygiene", "medical-devices", "personal-care", "vitamins"],
-        )
+        hidden = Category.objects.filter(is_active=False).order_by("slug").values_list("slug", flat=True)
+        self.assertEqual(list(hidden), ["healthcare-devices", "medicines", "vitamins-supplements"])
+        self.assertEqual(Category.objects.filter(is_active=True).count(), 12)
+
+    def test_keeps_a_sample_category_with_own_products(self):
+        run("seed_demo")
+        self.make_product(category=Category.objects.get(slug="medicines"))
+        run("load_shop")
+        self.assertTrue(Category.objects.get(slug="medicines").is_active)
+
+    def test_adds_the_later_products_to_a_running_shop(self):
+        """A shop that was opened with the first 15 products only."""
+        run("load_shop")
+        Product.objects.filter(sku__gt="MC-0015").delete()
+        Category.objects.filter(position__gt=5).delete()
+        Category.objects.filter(slug="vitamins").update(description="Changed in the dashboard", is_active=False)
+        Product.objects.filter(sku="MC-0001").update(price=250)
+        run("load_shop")
+        self.assertEqual((Product.objects.count(), Category.objects.count()), (49, 12))
+        self.assertEqual(Product.objects.get(sku="MC-0001").price, 250)
+        vitamins = Category.objects.get(slug="vitamins")
+        self.assertEqual((vitamins.description, vitamins.is_active), ("Changed in the dashboard", False))
 
     def test_runs_once(self):
         run("load_shop")
-        self.assertEqual(Product.objects.count(), 15)
+        self.assertEqual(Product.objects.count(), 49)
         Product.objects.filter(sku="MC-0001").update(price=250, is_active=False)
         PharmacySettings.objects.update(city="Madurai")
         run("load_shop")

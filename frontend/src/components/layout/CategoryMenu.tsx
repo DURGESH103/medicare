@@ -66,7 +66,7 @@ export function CategoryMenu({ categories, active }: { categories: Category[]; a
             transition={{ duration: 0.16 }}
             className="absolute top-full left-0 z-10 mt-2 w-[34rem] rounded-panel bg-white p-3 shadow-float ring-1 ring-line"
           >
-            <ul className="grid grid-cols-2 gap-1">
+            <ul className="grid max-h-[calc(100dvh-14rem)] grid-cols-2 gap-1 overflow-y-auto">
               {categories.map((category) => (
                 <li key={category.slug}>
                   <Link

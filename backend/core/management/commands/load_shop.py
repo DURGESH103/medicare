@@ -1,8 +1,9 @@
 """
 Replaces the sample shop with this pharmacy's own details and products, from core/shop.
 
-Runs once: it stops as soon as the pharmacy settings no longer hold the sample phone number,
-so it never overwrites later changes made in the dashboard.
+Each part runs once, so later changes made in the dashboard are never overwritten:
+- the details and first products, only while the settings still hold the sample phone number
+- the products added later, only while the shop has the first ones and none of these
 """
 import csv
 import json
@@ -25,6 +26,12 @@ def read_json(name):
     return json.loads((CORE / name).read_text(encoding="utf-8"))
 
 
+def read_products(name, start=1):
+    """The rows of a product list by product code."""
+    with (CORE / name).open(encoding="utf-8", newline="") as file:
+        return {f"MC-{number:04}": row for number, row in enumerate(csv.DictReader(file), start)}
+
+
 def image(path):
     return File((CORE / path).open("rb"), name=Path(path).name)
 
@@ -34,10 +41,14 @@ class Command(BaseCommand):
 
     @transaction.atomic
     def handle(self, *args, **options):
+        self.load_first()
+        self.load_more()
+
+    def load_first(self):
         PharmacySettings.load()
         settings = PharmacySettings.objects.select_for_update().get(pk=1)
         if settings.phone != PharmacySettings.DEFAULTS["phone"]:
-            self.stdout.write("The shop already has its own details. Nothing was changed.")
+            self.stdout.write("The shop already has its own details.")
             return
 
         shop = read_json("shop/shop.json")
@@ -48,11 +59,25 @@ class Command(BaseCommand):
 
         self.hide_samples(keep={item["slug"] for item in shop["categories"]})
         categories = {item["name"]: self.category(item, place) for place, item in enumerate(shop["categories"])}
-        with (CORE / "shop/products.csv").open(encoding="utf-8", newline="") as file:
-            rows = list(csv.DictReader(file))
-        for number, row in enumerate(rows, 1):
-            self.add_product(row, f"MC-{number:04}", categories, row["Name"] in shop["featured"])
+        rows = read_products("shop/products.csv")
+        for sku, row in rows.items():
+            self.add_product(row, sku, categories, row["Name"] in shop["featured"])
         self.stdout.write(self.style.SUCCESS(f"Loaded the pharmacy's details and {len(rows)} products"))
+
+    def load_more(self):
+        first = read_products("shop/products.csv")
+        rows = read_products("shop/more-products.csv", start=len(first) + 1)
+        if not Product.objects.filter(sku__in=first).exists() or Product.objects.filter(sku__in=rows).exists():
+            return
+        known, added = read_json("shop/shop.json")["categories"], read_json("shop/more.json")["categories"]
+        categories = {}
+        for place, item in enumerate(known + added):
+            # Categories that are already in use keep what was changed in the dashboard.
+            saved = Category.objects.filter(slug=item["slug"]).first() if item in known else None
+            categories[item["name"]] = saved or self.category(item, place)
+        for sku, row in rows.items():
+            self.add_product(row, sku, categories)
+        self.stdout.write(self.style.SUCCESS(f"Added {len(added)} categories and {len(rows)} more products"))
 
     def hide_samples(self, keep):
         samples = read_json("seed/demo.json")
@@ -72,7 +97,7 @@ class Command(BaseCommand):
         category.save()
         return category
 
-    def add_product(self, row, sku, categories, featured):
+    def add_product(self, row, sku, categories, featured=False):
         slug = slugify(row["Name"])
         if Product.objects.filter(slug=slug).exists():  # a hidden sample has the same name
             slug = f"{slug}-{sku.lower()}"

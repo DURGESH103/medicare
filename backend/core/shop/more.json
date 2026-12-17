@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "name": "Baby Care",
+      "slug": "baby-care",
+      "description": "Gentle basics from day one",
+      "image": "seed/images/category-baby-care.webp",
+      "image_alt": "Woman smiling at a laughing baby"
+    },
+    {
+      "name": "Oral Care",
+      "slug": "oral-care",
+      "description": "Brushes, paste and floss",
+      "image": "shop/images/toothbrush.webp",
+      "image_alt": "Four toothbrushes in different colours"
+    },
+    {
+      "name": "Hair Care",
+      "slug": "hair-care",
+      "description": "Wash, condition and comb",
+      "image": "shop/images/coconut-oil.webp",
+      "image_alt": "Bottle of coconut hair oil"
+    },
+    {
+      "name": "Women's Care",
+      "slug": "womens-care",
+      "description": "Pads, liners and cotton",
+      "image": "shop/images/cotton-pads.webp",
+      "image_alt": "Pack of cotton pads"
+    },
+    {
+      "name": "Supports & Mobility",
+      "slug": "supports-mobility",
+      "description": "Help with moving and comfort",
+      "image": "shop/images/back-support.webp",
+      "image_alt": "Adjustable lumbar support belt"
+    },
+    {
+      "name": "Nutrition & Wellness",
+      "slug": "nutrition-wellness",
+      "description": "Everyday food and drinks",
+      "image": "seed/images/category-nutrition.webp",
+      "image_alt": "Fruit and seed breakfast bowl surrounded by fresh ingredients"
+    }
+  ]
+}

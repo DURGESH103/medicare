@@ -22,7 +22,7 @@ export const siteConfig: SiteConfig = withPharmacySettings({
   legalName: "MediCare Healthcare",
   tagline: "Your everyday pharmacy, online",
   description:
-    "Vitamins, personal care, first aid, hygiene products and health devices from a team you can talk to. Delivered to your door.",
+    "Personal care, baby care, vitamins, first aid and health devices from a team you can talk to. Delivered to your door.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
 
   /**

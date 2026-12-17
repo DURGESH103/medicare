@@ -81,7 +81,7 @@ export function createClient({ refreshPath, ownAnswers }: ClientOptions) {
     return renewal;
   }
 
-  async function send(method: string, path: string, body?: object, canRenew = isBrowser): Promise<Response> {
+  async function send(method: string, path: string, body?: object, canRenew = isBrowser, retries = 4): Promise<Response> {
     const isForm = body instanceof FormData;
     let response: Response;
     try {
@@ -93,6 +93,11 @@ export function createClient({ refreshPath, ownAnswers }: ClientOptions) {
       });
     } catch (error) {
       if (isBrowser) throw new ApiError(0, "We could not reach the pharmacy. Check your connection and try again.");
+      // A build asks for many pages at once, and a small server may refuse some of them.
+      if (method === "GET" && retries > 0) {
+        await new Promise((resolve) => setTimeout(resolve, 250 * (5 - retries)));
+        return send(method, path, body, canRenew, retries - 1);
+      }
       throw new Error(`Could not reach the API at ${apiUrl}. Is the Django server running?`, { cause: error });
     }
     if (response.status === 401 && canRenew && !ownAnswers.test(path) && (await renewSession())) {

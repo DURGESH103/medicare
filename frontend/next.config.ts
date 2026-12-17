@@ -28,6 +28,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
+  // Build a few pages at a time. Otherwise hundreds of requests reach the API at once, and a small server refuses some.
+  experimental: { cpus: 2, staticGenerationMaxConcurrency: 4 },
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [new URL("/media/**", apiUrl.origin)],

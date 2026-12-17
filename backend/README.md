@@ -44,7 +44,7 @@ After updating the code, run `migrate` again before starting the server.
 `seed_demo` adds sample categories, products, articles and reviews. Running it again adds nothing twice.
 
 `load_shop` then puts this pharmacy's own details and products in their place, from `core/shop/shop.json`,
-`core/shop/products.csv` and `core/shop/images/`. The samples are hidden, not deleted. It works only while the
+`core/shop/products.csv` and `core/shop/images/`. Then it adds `more.json` and `more-products.csv` once. The samples are hidden, not deleted. It works only while the
 pharmacy settings still hold the sample phone number; after that, make changes in the admin dashboard.
 
 ## Apps

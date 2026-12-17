@@ -47,7 +47,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         question: "Can I return a product?",
-        answer: `Most unopened products can be returned within ${delivery.returnWindowDays} days of delivery. Medicines and supplements cannot be returned for safety reasons unless they arrived damaged, expired or incorrect.`,
+        answer: `Most unopened products can be returned within ${delivery.returnWindowDays} days of delivery. Medicines, supplements and food cannot be returned for safety reasons unless they arrived damaged, expired or incorrect.`,
       },
       {
         question: "What if something arrives damaged?",
